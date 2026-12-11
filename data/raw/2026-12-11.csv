@@ -1,0 +1,1408 @@
+tanggal,kode_wilayah,nama_wilayah,id_komoditas,nama_komoditas,kategori,satuan,harga_rp,waktu_scrape
+2026-12-11,pacitankab,Kabupaten Pacitan,2,Beras Premium,BERAS,kg,14800,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,4,Beras Medium,BERAS,kg,13500,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,7,Gula Kristal Putih,GULA,kg,18666,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,10,Minyak Goreng Curah,MINYAK GORENG,kg,19500,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,92,Minyak Goreng Kemasan Premium,MINYAK GORENG,1 liter,22000,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,95,Minyak Goreng Kemasan Sederhana,MINYAK GORENG,1 liter,20000,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,96,Minyak Goreng MINYAKITA,MINYAK GORENG,1 liter,15700,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,12,Daging Sapi Paha Belakang,DAGING,kg,146666,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,13,Daging Ayam Ras,DAGING,kg,38666,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,14,Daging Ayam Kampung,DAGING,ekor,66333,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,16,Telur Ayam Ras,TELUR AYAM,kg,24333,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,17,Telur Ayam Kampung,TELUR AYAM,kg,62666,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,20,Susu Kental Manis Merk Bendera,SUSU,370 gr/kl,12333,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,21,Susu Kental Manis Merk Indomilk,SUSU,370 gr/kl,13000,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,23,Susu Bubuk Merk Bendera (Instant),SUSU,400 gr/dos,43250,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,24,Susu Bubuk Merk Indomilk (Instant),SUSU,400 gr/dos,45750,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,25,Jagung Pipilan Kering,JAGUNG PIPILAN KERING,kg,7583,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,27,Bata,GARAM BERYODIUM,buah,7000,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,28,Halus,GARAM BERYODIUM,kg,11666,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,30,Terigu Protein Sedang (Kemasan),TEPUNG TERIGU,kg,12166,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,32,Kedelai Impor,KACANG KEDELAI,kg,12333,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,33,Kedelai Lokal,KACANG KEDELAI,kg,16166,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,35,Indomie Rasa Kari Ayam,MIE INSTANT,bungkus,3433,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,37,Cabe Merah Keriting,CABE,kg,60666,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,38,Cabe Merah Besar,CABE,kg,49666,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,50,Cabe Rawit Merah,CABE,kg,67000,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,39,Bawang Merah,BAWANG,kg,30666,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,49,Bawang Putih Sinco/Honan,BAWANG,kg,28000,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,40,Ikan Asin Teri,IKAN ASIN TERI,kg,87333,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,41,KACANG HIJAU,KACANG HIJAU,kg,27000,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,42,KACANG TANAH,KACANG TANAH,kg,37333,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,43,KETELA POHON,KETELA POHON,kg,6500,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,44,KOL/KUBIS,SAYUR MAYUR,kg,14000,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,45,KENTANG,SAYUR MAYUR,kg,15666,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,46,Tomat Merah,SAYUR MAYUR,kg,12666,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,47,WORTEL,SAYUR MAYUR,kg,15000,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,48,BUNCIS,SAYUR MAYUR,kg,11666,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,54,Semen Gresik,SEMEN,40 kg,54000,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,55,Semen Tiga Roda,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,89,Semen Padang,SEMEN,40 kg,47250,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,90,Semen Tonasa,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,91,Semen Bosowa,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,93,Semen Dynamix,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,58,Ikan Bandeng,IKAN SEGAR,kg,23000,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,59,Ikan Kembung,IKAN SEGAR,kg,25000,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,61,Ikan Tuna,IKAN SEGAR,kg,28000,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,60,Ikan Tongkol,IKAN SEGAR,kg,21000,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,62,Ikan Cakalang,IKAN SEGAR,kg,23000,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,67,KAYU BALOK MERANTI (4 X 10),KAYU BALOK MERANTI (4 X 10),btg,,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,68,Papan Meranti (4m X 3cm X 20mm),PAPAN MERANTI (4M X 3CM X 20MM),lembar,,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,69,TRIPLEK (6MM),TRIPLEK (6MM),lembar,72333,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,71,Besi Beton 6 mm (12/9m),BESI BETON (SNI MURNI),btg,43000,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,72,Besi Beton 8 mm (12/9m),BESI BETON (SNI MURNI),btg,59666,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,73,Besi Beton 10 mm (12/9m),BESI BETON (SNI MURNI),btg,91000,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,74,Besi Beton 12 mm (12/9m),BESI BETON (SNI MURNI),btg,115333,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,81,Paku Ukuran 10Cm,PAKU,kg,22000,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,76,Paku Ukuran 2 Cm,PAKU,kg,22000,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,77,Paku Ukuran 3Cm,PAKU,kg,21666,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,78,Paku Ukuran 4Cm,PAKU,kg,19333,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,79,Paku Ukuran 5Cm,PAKU,kg,16666,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,80,Paku Ukuran 7Cm,PAKU,kg,17000,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,82,GAS ELPIGI 3 Kg,GAS ELPIGI 3 KG,kg,18333,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,84,Pupuk KCL Non Subsidi,PUPUK,kg,16666,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,85,Pupuk NPK Non Subsidi,PUPUK,kg,12666,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,86,Pupuk SP 35 Non Subsidi,PUPUK,kg,8000,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,87,Pupuk Urea Non Subsidi,PUPUK,kg,13333,2026-12-11 13:10:19
+2026-12-11,pacitankab,Kabupaten Pacitan,88,Pupuk ZA Non Subsidi,PUPUK,kg,9200,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,2,Beras Premium,BERAS,kg,14900,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,4,Beras Medium,BERAS,kg,13500,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,7,Gula Kristal Putih,GULA,kg,18500,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,10,Minyak Goreng Curah,MINYAK GORENG,kg,22000,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,92,Minyak Goreng Kemasan Premium,MINYAK GORENG,1 liter,19000,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,95,Minyak Goreng Kemasan Sederhana,MINYAK GORENG,1 liter,15500,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,96,Minyak Goreng MINYAKITA,MINYAK GORENG,1 liter,16000,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,12,Daging Sapi Paha Belakang,DAGING,kg,137500,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,13,Daging Ayam Ras,DAGING,kg,40000,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,14,Daging Ayam Kampung,DAGING,ekor,100000,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,16,Telur Ayam Ras,TELUR AYAM,kg,27500,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,17,Telur Ayam Kampung,TELUR AYAM,kg,42000,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,20,Susu Kental Manis Merk Bendera,SUSU,370 gr/kl,12000,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,21,Susu Kental Manis Merk Indomilk,SUSU,370 gr/kl,15000,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,23,Susu Bubuk Merk Bendera (Instant),SUSU,400 gr/dos,50000,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,24,Susu Bubuk Merk Indomilk (Instant),SUSU,400 gr/dos,,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,25,Jagung Pipilan Kering,JAGUNG PIPILAN KERING,kg,9000,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,27,Bata,GARAM BERYODIUM,buah,1500,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,28,Halus,GARAM BERYODIUM,kg,8000,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,30,Terigu Protein Sedang (Kemasan),TEPUNG TERIGU,kg,12000,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,32,Kedelai Impor,KACANG KEDELAI,kg,11000,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,33,Kedelai Lokal,KACANG KEDELAI,kg,10500,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,35,Indomie Rasa Kari Ayam,MIE INSTANT,bungkus,3000,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,37,Cabe Merah Keriting,CABE,kg,,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,38,Cabe Merah Besar,CABE,kg,47500,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,50,Cabe Rawit Merah,CABE,kg,82500,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,39,Bawang Merah,BAWANG,kg,35000,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,49,Bawang Putih Sinco/Honan,BAWANG,kg,30000,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,40,Ikan Asin Teri,IKAN ASIN TERI,kg,80000,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,41,KACANG HIJAU,KACANG HIJAU,kg,34000,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,42,KACANG TANAH,KACANG TANAH,kg,45000,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,43,KETELA POHON,KETELA POHON,kg,7000,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,44,KOL/KUBIS,SAYUR MAYUR,kg,17500,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,45,KENTANG,SAYUR MAYUR,kg,12500,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,46,Tomat Merah,SAYUR MAYUR,kg,14000,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,47,WORTEL,SAYUR MAYUR,kg,20000,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,48,BUNCIS,SAYUR MAYUR,kg,24000,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,54,Semen Gresik,SEMEN,40 kg,57000,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,55,Semen Tiga Roda,SEMEN,40 kg,53000,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,89,Semen Padang,SEMEN,40 kg,45000,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,90,Semen Tonasa,SEMEN,40 kg,47000,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,91,Semen Bosowa,SEMEN,40 kg,47000,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,93,Semen Dynamix,SEMEN,40 kg,44000,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,58,Ikan Bandeng,IKAN SEGAR,kg,,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,59,Ikan Kembung,IKAN SEGAR,kg,,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,61,Ikan Tuna,IKAN SEGAR,kg,,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,60,Ikan Tongkol,IKAN SEGAR,kg,,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,62,Ikan Cakalang,IKAN SEGAR,kg,,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,67,KAYU BALOK MERANTI (4 X 10),KAYU BALOK MERANTI (4 X 10),btg,,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,68,Papan Meranti (4m X 3cm X 20mm),PAPAN MERANTI (4M X 3CM X 20MM),lembar,,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,69,TRIPLEK (6MM),TRIPLEK (6MM),lembar,,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,71,Besi Beton 6 mm (12/9m),BESI BETON (SNI MURNI),btg,,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,72,Besi Beton 8 mm (12/9m),BESI BETON (SNI MURNI),btg,,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,73,Besi Beton 10 mm (12/9m),BESI BETON (SNI MURNI),btg,,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,74,Besi Beton 12 mm (12/9m),BESI BETON (SNI MURNI),btg,,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,81,Paku Ukuran 10Cm,PAKU,kg,,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,76,Paku Ukuran 2 Cm,PAKU,kg,,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,77,Paku Ukuran 3Cm,PAKU,kg,,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,78,Paku Ukuran 4Cm,PAKU,kg,,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,79,Paku Ukuran 5Cm,PAKU,kg,,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,80,Paku Ukuran 7Cm,PAKU,kg,,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,82,GAS ELPIGI 3 Kg,GAS ELPIGI 3 KG,kg,20000,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,84,Pupuk KCL Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,85,Pupuk NPK Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,86,Pupuk SP 35 Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,87,Pupuk Urea Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,pamekasankab,Kabupaten Pamekasan,88,Pupuk ZA Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,2,Beras Premium,BERAS,kg,14333,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,4,Beras Medium,BERAS,kg,13266,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,7,Gula Kristal Putih,GULA,kg,17733,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,10,Minyak Goreng Curah,MINYAK GORENG,kg,19666,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,92,Minyak Goreng Kemasan Premium,MINYAK GORENG,1 liter,20933,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,95,Minyak Goreng Kemasan Sederhana,MINYAK GORENG,1 liter,18433,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,96,Minyak Goreng MINYAKITA,MINYAK GORENG,1 liter,15700,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,12,Daging Sapi Paha Belakang,DAGING,kg,130000,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,13,Daging Ayam Ras,DAGING,kg,35666,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,14,Daging Ayam Kampung,DAGING,ekor,65000,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,16,Telur Ayam Ras,TELUR AYAM,kg,25833,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,17,Telur Ayam Kampung,TELUR AYAM,kg,44233,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,20,Susu Kental Manis Merk Bendera,SUSU,370 gr/kl,12566,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,21,Susu Kental Manis Merk Indomilk,SUSU,370 gr/kl,12566,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,23,Susu Bubuk Merk Bendera (Instant),SUSU,400 gr/dos,42166,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,24,Susu Bubuk Merk Indomilk (Instant),SUSU,400 gr/dos,43000,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,25,Jagung Pipilan Kering,JAGUNG PIPILAN KERING,kg,8000,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,27,Bata,GARAM BERYODIUM,buah,766,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,28,Halus,GARAM BERYODIUM,kg,8333,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,30,Terigu Protein Sedang (Kemasan),TEPUNG TERIGU,kg,10233,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,32,Kedelai Impor,KACANG KEDELAI,kg,12166,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,33,Kedelai Lokal,KACANG KEDELAI,kg,12833,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,35,Indomie Rasa Kari Ayam,MIE INSTANT,bungkus,3000,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,37,Cabe Merah Keriting,CABE,kg,48600,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,38,Cabe Merah Besar,CABE,kg,39166,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,50,Cabe Rawit Merah,CABE,kg,70666,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,39,Bawang Merah,BAWANG,kg,32666,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,49,Bawang Putih Sinco/Honan,BAWANG,kg,30000,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,40,Ikan Asin Teri,IKAN ASIN TERI,kg,66166,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,41,KACANG HIJAU,KACANG HIJAU,kg,26900,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,42,KACANG TANAH,KACANG TANAH,kg,38333,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,43,KETELA POHON,KETELA POHON,kg,5833,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,44,KOL/KUBIS,SAYUR MAYUR,kg,11333,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,45,KENTANG,SAYUR MAYUR,kg,15166,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,46,Tomat Merah,SAYUR MAYUR,kg,10633,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,47,WORTEL,SAYUR MAYUR,kg,14000,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,48,BUNCIS,SAYUR MAYUR,kg,19333,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,54,Semen Gresik,SEMEN,40 kg,59000,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,55,Semen Tiga Roda,SEMEN,40 kg,52666,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,89,Semen Padang,SEMEN,40 kg,49666,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,90,Semen Tonasa,SEMEN,40 kg,49333,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,91,Semen Bosowa,SEMEN,40 kg,50000,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,93,Semen Dynamix,SEMEN,40 kg,51000,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,58,Ikan Bandeng,IKAN SEGAR,kg,34333,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,59,Ikan Kembung,IKAN SEGAR,kg,33666,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,61,Ikan Tuna,IKAN SEGAR,kg,35333,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,60,Ikan Tongkol,IKAN SEGAR,kg,33000,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,62,Ikan Cakalang,IKAN SEGAR,kg,32333,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,67,KAYU BALOK MERANTI (4 X 10),KAYU BALOK MERANTI (4 X 10),btg,78333,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,68,Papan Meranti (4m X 3cm X 20mm),PAPAN MERANTI (4M X 3CM X 20MM),lembar,89000,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,69,TRIPLEK (6MM),TRIPLEK (6MM),lembar,84666,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,71,Besi Beton 6 mm (12/9m),BESI BETON (SNI MURNI),btg,34666,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,72,Besi Beton 8 mm (12/9m),BESI BETON (SNI MURNI),btg,49333,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,73,Besi Beton 10 mm (12/9m),BESI BETON (SNI MURNI),btg,74000,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,74,Besi Beton 12 mm (12/9m),BESI BETON (SNI MURNI),btg,97666,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,81,Paku Ukuran 10Cm,PAKU,kg,18833,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,76,Paku Ukuran 2 Cm,PAKU,kg,18833,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,77,Paku Ukuran 3Cm,PAKU,kg,18833,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,78,Paku Ukuran 4Cm,PAKU,kg,18833,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,79,Paku Ukuran 5Cm,PAKU,kg,18500,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,80,Paku Ukuran 7Cm,PAKU,kg,18500,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,82,GAS ELPIGI 3 Kg,GAS ELPIGI 3 KG,kg,20000,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,84,Pupuk KCL Non Subsidi,PUPUK,kg,7666,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,85,Pupuk NPK Non Subsidi,PUPUK,kg,8900,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,86,Pupuk SP 35 Non Subsidi,PUPUK,kg,6833,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,87,Pupuk Urea Non Subsidi,PUPUK,kg,5833,2026-12-11 13:10:19
+2026-12-11,pasuruankab,Kabupaten Pasuruan,88,Pupuk ZA Non Subsidi,PUPUK,kg,5000,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,2,Beras Premium,BERAS,kg,15250,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,4,Beras Medium,BERAS,kg,13250,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,7,Gula Kristal Putih,GULA,kg,17750,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,10,Minyak Goreng Curah,MINYAK GORENG,kg,21000,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,92,Minyak Goreng Kemasan Premium,MINYAK GORENG,1 liter,21000,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,95,Minyak Goreng Kemasan Sederhana,MINYAK GORENG,1 liter,19000,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,96,Minyak Goreng MINYAKITA,MINYAK GORENG,1 liter,17100,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,12,Daging Sapi Paha Belakang,DAGING,kg,145000,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,13,Daging Ayam Ras,DAGING,kg,35500,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,14,Daging Ayam Kampung,DAGING,ekor,65000,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,16,Telur Ayam Ras,TELUR AYAM,kg,24500,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,17,Telur Ayam Kampung,TELUR AYAM,kg,48000,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,20,Susu Kental Manis Merk Bendera,SUSU,370 gr/kl,10250,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,21,Susu Kental Manis Merk Indomilk,SUSU,370 gr/kl,9750,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,23,Susu Bubuk Merk Bendera (Instant),SUSU,400 gr/dos,,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,24,Susu Bubuk Merk Indomilk (Instant),SUSU,400 gr/dos,,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,25,Jagung Pipilan Kering,JAGUNG PIPILAN KERING,kg,6250,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,27,Bata,GARAM BERYODIUM,buah,2750,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,28,Halus,GARAM BERYODIUM,kg,11000,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,30,Terigu Protein Sedang (Kemasan),TEPUNG TERIGU,kg,12250,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,32,Kedelai Impor,KACANG KEDELAI,kg,12500,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,33,Kedelai Lokal,KACANG KEDELAI,kg,14000,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,35,Indomie Rasa Kari Ayam,MIE INSTANT,bungkus,3000,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,37,Cabe Merah Keriting,CABE,kg,56000,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,38,Cabe Merah Besar,CABE,kg,36000,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,50,Cabe Rawit Merah,CABE,kg,69000,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,39,Bawang Merah,BAWANG,kg,30500,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,49,Bawang Putih Sinco/Honan,BAWANG,kg,25500,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,40,Ikan Asin Teri,IKAN ASIN TERI,kg,75500,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,41,KACANG HIJAU,KACANG HIJAU,kg,28500,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,42,KACANG TANAH,KACANG TANAH,kg,38500,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,43,KETELA POHON,KETELA POHON,kg,3000,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,44,KOL/KUBIS,SAYUR MAYUR,kg,14000,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,45,KENTANG,SAYUR MAYUR,kg,15000,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,46,Tomat Merah,SAYUR MAYUR,kg,12500,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,47,WORTEL,SAYUR MAYUR,kg,13000,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,48,BUNCIS,SAYUR MAYUR,kg,12500,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,54,Semen Gresik,SEMEN,40 kg,58000,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,55,Semen Tiga Roda,SEMEN,40 kg,51000,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,89,Semen Padang,SEMEN,40 kg,48000,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,90,Semen Tonasa,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,91,Semen Bosowa,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,93,Semen Dynamix,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,58,Ikan Bandeng,IKAN SEGAR,kg,33500,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,59,Ikan Kembung,IKAN SEGAR,kg,37000,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,61,Ikan Tuna,IKAN SEGAR,kg,41500,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,60,Ikan Tongkol,IKAN SEGAR,kg,36500,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,62,Ikan Cakalang,IKAN SEGAR,kg,36000,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,67,KAYU BALOK MERANTI (4 X 10),KAYU BALOK MERANTI (4 X 10),btg,,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,68,Papan Meranti (4m X 3cm X 20mm),PAPAN MERANTI (4M X 3CM X 20MM),lembar,,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,69,TRIPLEK (6MM),TRIPLEK (6MM),lembar,71250,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,71,Besi Beton 6 mm (12/9m),BESI BETON (SNI MURNI),btg,31250,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,72,Besi Beton 8 mm (12/9m),BESI BETON (SNI MURNI),btg,50500,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,73,Besi Beton 10 mm (12/9m),BESI BETON (SNI MURNI),btg,77000,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,74,Besi Beton 12 mm (12/9m),BESI BETON (SNI MURNI),btg,112250,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,81,Paku Ukuran 10Cm,PAKU,kg,21500,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,76,Paku Ukuran 2 Cm,PAKU,kg,21500,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,77,Paku Ukuran 3Cm,PAKU,kg,21500,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,78,Paku Ukuran 4Cm,PAKU,kg,21500,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,79,Paku Ukuran 5Cm,PAKU,kg,21250,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,80,Paku Ukuran 7Cm,PAKU,kg,21250,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,82,GAS ELPIGI 3 Kg,GAS ELPIGI 3 KG,kg,20000,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,84,Pupuk KCL Non Subsidi,PUPUK,kg,16200,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,85,Pupuk NPK Non Subsidi,PUPUK,kg,16700,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,86,Pupuk SP 35 Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,87,Pupuk Urea Non Subsidi,PUPUK,kg,10200,2026-12-11 13:10:19
+2026-12-11,ponorogokab,Kabupaten Ponorogo,88,Pupuk ZA Non Subsidi,PUPUK,kg,6350,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,2,Beras Premium,BERAS,kg,15433,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,4,Beras Medium,BERAS,kg,14100,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,7,Gula Kristal Putih,GULA,kg,17666,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,10,Minyak Goreng Curah,MINYAK GORENG,kg,19666,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,92,Minyak Goreng Kemasan Premium,MINYAK GORENG,1 liter,20333,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,95,Minyak Goreng Kemasan Sederhana,MINYAK GORENG,1 liter,19000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,96,Minyak Goreng MINYAKITA,MINYAK GORENG,1 liter,15700,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,12,Daging Sapi Paha Belakang,DAGING,kg,131666,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,13,Daging Ayam Ras,DAGING,kg,40000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,14,Daging Ayam Kampung,DAGING,ekor,60666,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,16,Telur Ayam Ras,TELUR AYAM,kg,24833,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,17,Telur Ayam Kampung,TELUR AYAM,kg,31333,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,20,Susu Kental Manis Merk Bendera,SUSU,370 gr/kl,12333,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,21,Susu Kental Manis Merk Indomilk,SUSU,370 gr/kl,12000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,23,Susu Bubuk Merk Bendera (Instant),SUSU,400 gr/dos,39000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,24,Susu Bubuk Merk Indomilk (Instant),SUSU,400 gr/dos,30666,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,25,Jagung Pipilan Kering,JAGUNG PIPILAN KERING,kg,7833,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,27,Bata,GARAM BERYODIUM,buah,2000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,28,Halus,GARAM BERYODIUM,kg,8000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,30,Terigu Protein Sedang (Kemasan),TEPUNG TERIGU,kg,12333,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,32,Kedelai Impor,KACANG KEDELAI,kg,15000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,33,Kedelai Lokal,KACANG KEDELAI,kg,16000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,35,Indomie Rasa Kari Ayam,MIE INSTANT,bungkus,2999,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,37,Cabe Merah Keriting,CABE,kg,34000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,38,Cabe Merah Besar,CABE,kg,34333,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,50,Cabe Rawit Merah,CABE,kg,60000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,39,Bawang Merah,BAWANG,kg,26000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,49,Bawang Putih Sinco/Honan,BAWANG,kg,27666,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,40,Ikan Asin Teri,IKAN ASIN TERI,kg,99666,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,41,KACANG HIJAU,KACANG HIJAU,kg,20666,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,42,KACANG TANAH,KACANG TANAH,kg,43666,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,43,KETELA POHON,KETELA POHON,kg,5000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,44,KOL/KUBIS,SAYUR MAYUR,kg,12000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,45,KENTANG,SAYUR MAYUR,kg,15000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,46,Tomat Merah,SAYUR MAYUR,kg,7000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,47,WORTEL,SAYUR MAYUR,kg,14666,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,48,BUNCIS,SAYUR MAYUR,kg,16000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,54,Semen Gresik,SEMEN,40 kg,50000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,55,Semen Tiga Roda,SEMEN,40 kg,45000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,89,Semen Padang,SEMEN,40 kg,48000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,90,Semen Tonasa,SEMEN,40 kg,45000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,91,Semen Bosowa,SEMEN,40 kg,45000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,93,Semen Dynamix,SEMEN,40 kg,45000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,58,Ikan Bandeng,IKAN SEGAR,kg,25000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,59,Ikan Kembung,IKAN SEGAR,kg,25000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,61,Ikan Tuna,IKAN SEGAR,kg,40000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,60,Ikan Tongkol,IKAN SEGAR,kg,35000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,62,Ikan Cakalang,IKAN SEGAR,kg,30000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,67,KAYU BALOK MERANTI (4 X 10),KAYU BALOK MERANTI (4 X 10),btg,61000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,68,Papan Meranti (4m X 3cm X 20mm),PAPAN MERANTI (4M X 3CM X 20MM),lembar,120000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,69,TRIPLEK (6MM),TRIPLEK (6MM),lembar,67000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,71,Besi Beton 6 mm (12/9m),BESI BETON (SNI MURNI),btg,20000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,72,Besi Beton 8 mm (12/9m),BESI BETON (SNI MURNI),btg,34000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,73,Besi Beton 10 mm (12/9m),BESI BETON (SNI MURNI),btg,50000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,74,Besi Beton 12 mm (12/9m),BESI BETON (SNI MURNI),btg,76000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,81,Paku Ukuran 10Cm,PAKU,kg,11000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,76,Paku Ukuran 2 Cm,PAKU,kg,16000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,77,Paku Ukuran 3Cm,PAKU,kg,15000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,78,Paku Ukuran 4Cm,PAKU,kg,15000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,79,Paku Ukuran 5Cm,PAKU,kg,16000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,80,Paku Ukuran 7Cm,PAKU,kg,18000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,82,GAS ELPIGI 3 Kg,GAS ELPIGI 3 KG,kg,20000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,84,Pupuk KCL Non Subsidi,PUPUK,kg,5000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,85,Pupuk NPK Non Subsidi,PUPUK,kg,15000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,86,Pupuk SP 35 Non Subsidi,PUPUK,kg,10000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,87,Pupuk Urea Non Subsidi,PUPUK,kg,5000,2026-12-11 13:10:19
+2026-12-11,probolinggokab,Kabupaten Probolinggo,88,Pupuk ZA Non Subsidi,PUPUK,kg,7000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,2,Beras Premium,BERAS,kg,14900,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,4,Beras Medium,BERAS,kg,13150,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,7,Gula Kristal Putih,GULA,kg,18500,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,10,Minyak Goreng Curah,MINYAK GORENG,kg,22000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,92,Minyak Goreng Kemasan Premium,MINYAK GORENG,1 liter,24000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,95,Minyak Goreng Kemasan Sederhana,MINYAK GORENG,1 liter,19500,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,96,Minyak Goreng MINYAKITA,MINYAK GORENG,1 liter,15700,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,12,Daging Sapi Paha Belakang,DAGING,kg,140000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,13,Daging Ayam Ras,DAGING,kg,39500,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,14,Daging Ayam Kampung,DAGING,ekor,80000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,16,Telur Ayam Ras,TELUR AYAM,kg,25000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,17,Telur Ayam Kampung,TELUR AYAM,kg,40000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,20,Susu Kental Manis Merk Bendera,SUSU,370 gr/kl,12000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,21,Susu Kental Manis Merk Indomilk,SUSU,370 gr/kl,12750,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,23,Susu Bubuk Merk Bendera (Instant),SUSU,400 gr/dos,40000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,24,Susu Bubuk Merk Indomilk (Instant),SUSU,400 gr/dos,,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,25,Jagung Pipilan Kering,JAGUNG PIPILAN KERING,kg,6000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,27,Bata,GARAM BERYODIUM,buah,,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,28,Halus,GARAM BERYODIUM,kg,11000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,30,Terigu Protein Sedang (Kemasan),TEPUNG TERIGU,kg,12000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,32,Kedelai Impor,KACANG KEDELAI,kg,13000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,33,Kedelai Lokal,KACANG KEDELAI,kg,,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,35,Indomie Rasa Kari Ayam,MIE INSTANT,bungkus,3500,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,37,Cabe Merah Keriting,CABE,kg,,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,38,Cabe Merah Besar,CABE,kg,30000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,50,Cabe Rawit Merah,CABE,kg,60000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,39,Bawang Merah,BAWANG,kg,30000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,49,Bawang Putih Sinco/Honan,BAWANG,kg,28500,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,40,Ikan Asin Teri,IKAN ASIN TERI,kg,80000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,41,KACANG HIJAU,KACANG HIJAU,kg,28000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,42,KACANG TANAH,KACANG TANAH,kg,42000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,43,KETELA POHON,KETELA POHON,kg,6000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,44,KOL/KUBIS,SAYUR MAYUR,kg,18000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,45,KENTANG,SAYUR MAYUR,kg,17000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,46,Tomat Merah,SAYUR MAYUR,kg,13000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,47,WORTEL,SAYUR MAYUR,kg,19000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,48,BUNCIS,SAYUR MAYUR,kg,25000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,54,Semen Gresik,SEMEN,40 kg,56000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,55,Semen Tiga Roda,SEMEN,40 kg,54000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,89,Semen Padang,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,90,Semen Tonasa,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,91,Semen Bosowa,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,93,Semen Dynamix,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,58,Ikan Bandeng,IKAN SEGAR,kg,50000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,59,Ikan Kembung,IKAN SEGAR,kg,30000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,61,Ikan Tuna,IKAN SEGAR,kg,,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,60,Ikan Tongkol,IKAN SEGAR,kg,32000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,62,Ikan Cakalang,IKAN SEGAR,kg,,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,67,KAYU BALOK MERANTI (4 X 10),KAYU BALOK MERANTI (4 X 10),btg,,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,68,Papan Meranti (4m X 3cm X 20mm),PAPAN MERANTI (4M X 3CM X 20MM),lembar,,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,69,TRIPLEK (6MM),TRIPLEK (6MM),lembar,75000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,71,Besi Beton 6 mm (12/9m),BESI BETON (SNI MURNI),btg,28500,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,72,Besi Beton 8 mm (12/9m),BESI BETON (SNI MURNI),btg,43500,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,73,Besi Beton 10 mm (12/9m),BESI BETON (SNI MURNI),btg,,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,74,Besi Beton 12 mm (12/9m),BESI BETON (SNI MURNI),btg,100000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,81,Paku Ukuran 10Cm,PAKU,kg,22000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,76,Paku Ukuran 2 Cm,PAKU,kg,22000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,77,Paku Ukuran 3Cm,PAKU,kg,22000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,78,Paku Ukuran 4Cm,PAKU,kg,22000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,79,Paku Ukuran 5Cm,PAKU,kg,22000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,80,Paku Ukuran 7Cm,PAKU,kg,22000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,82,GAS ELPIGI 3 Kg,GAS ELPIGI 3 KG,kg,18500,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,84,Pupuk KCL Non Subsidi,PUPUK,kg,18500,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,85,Pupuk NPK Non Subsidi,PUPUK,kg,15000,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,86,Pupuk SP 35 Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,87,Pupuk Urea Non Subsidi,PUPUK,kg,12500,2026-12-11 13:10:19
+2026-12-11,sampangkab,Kabupaten Sampang,88,Pupuk ZA Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,2,Beras Premium,BERAS,kg,15600,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,4,Beras Medium,BERAS,kg,13500,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,7,Gula Kristal Putih,GULA,kg,18250,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,10,Minyak Goreng Curah,MINYAK GORENG,kg,20400,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,92,Minyak Goreng Kemasan Premium,MINYAK GORENG,1 liter,22000,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,95,Minyak Goreng Kemasan Sederhana,MINYAK GORENG,1 liter,20000,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,96,Minyak Goreng MINYAKITA,MINYAK GORENG,1 liter,15850,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,12,Daging Sapi Paha Belakang,DAGING,kg,130000,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,13,Daging Ayam Ras,DAGING,kg,38000,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,14,Daging Ayam Kampung,DAGING,ekor,62500,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,16,Telur Ayam Ras,TELUR AYAM,kg,26000,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,17,Telur Ayam Kampung,TELUR AYAM,kg,62500,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,20,Susu Kental Manis Merk Bendera,SUSU,370 gr/kl,12750,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,21,Susu Kental Manis Merk Indomilk,SUSU,370 gr/kl,12500,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,23,Susu Bubuk Merk Bendera (Instant),SUSU,400 gr/dos,,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,24,Susu Bubuk Merk Indomilk (Instant),SUSU,400 gr/dos,38000,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,25,Jagung Pipilan Kering,JAGUNG PIPILAN KERING,kg,10500,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,27,Bata,GARAM BERYODIUM,buah,500,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,28,Halus,GARAM BERYODIUM,kg,8600,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,30,Terigu Protein Sedang (Kemasan),TEPUNG TERIGU,kg,10500,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,32,Kedelai Impor,KACANG KEDELAI,kg,11800,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,33,Kedelai Lokal,KACANG KEDELAI,kg,,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,35,Indomie Rasa Kari Ayam,MIE INSTANT,bungkus,3100,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,37,Cabe Merah Keriting,CABE,kg,44500,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,38,Cabe Merah Besar,CABE,kg,40000,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,50,Cabe Rawit Merah,CABE,kg,65000,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,39,Bawang Merah,BAWANG,kg,29500,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,49,Bawang Putih Sinco/Honan,BAWANG,kg,34700,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,40,Ikan Asin Teri,IKAN ASIN TERI,kg,80000,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,41,KACANG HIJAU,KACANG HIJAU,kg,28000,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,42,KACANG TANAH,KACANG TANAH,kg,41500,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,43,KETELA POHON,KETELA POHON,kg,7500,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,44,KOL/KUBIS,SAYUR MAYUR,kg,12500,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,45,KENTANG,SAYUR MAYUR,kg,12500,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,46,Tomat Merah,SAYUR MAYUR,kg,13500,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,47,WORTEL,SAYUR MAYUR,kg,14000,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,48,BUNCIS,SAYUR MAYUR,kg,20000,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,54,Semen Gresik,SEMEN,40 kg,60500,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,55,Semen Tiga Roda,SEMEN,40 kg,55000,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,89,Semen Padang,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,90,Semen Tonasa,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,91,Semen Bosowa,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,93,Semen Dynamix,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,58,Ikan Bandeng,IKAN SEGAR,kg,45000,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,59,Ikan Kembung,IKAN SEGAR,kg,,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,61,Ikan Tuna,IKAN SEGAR,kg,45000,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,60,Ikan Tongkol,IKAN SEGAR,kg,42500,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,62,Ikan Cakalang,IKAN SEGAR,kg,45000,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,67,KAYU BALOK MERANTI (4 X 10),KAYU BALOK MERANTI (4 X 10),btg,112500,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,68,Papan Meranti (4m X 3cm X 20mm),PAPAN MERANTI (4M X 3CM X 20MM),lembar,80000,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,69,TRIPLEK (6MM),TRIPLEK (6MM),lembar,87500,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,71,Besi Beton 6 mm (12/9m),BESI BETON (SNI MURNI),btg,35000,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,72,Besi Beton 8 mm (12/9m),BESI BETON (SNI MURNI),btg,65000,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,73,Besi Beton 10 mm (12/9m),BESI BETON (SNI MURNI),btg,70000,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,74,Besi Beton 12 mm (12/9m),BESI BETON (SNI MURNI),btg,95000,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,81,Paku Ukuran 10Cm,PAKU,kg,20000,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,76,Paku Ukuran 2 Cm,PAKU,kg,20000,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,77,Paku Ukuran 3Cm,PAKU,kg,20000,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,78,Paku Ukuran 4Cm,PAKU,kg,20000,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,79,Paku Ukuran 5Cm,PAKU,kg,20000,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,80,Paku Ukuran 7Cm,PAKU,kg,20000,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,82,GAS ELPIGI 3 Kg,GAS ELPIGI 3 KG,kg,20000,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,84,Pupuk KCL Non Subsidi,PUPUK,kg,10000,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,85,Pupuk NPK Non Subsidi,PUPUK,kg,20000,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,86,Pupuk SP 35 Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,87,Pupuk Urea Non Subsidi,PUPUK,kg,12000,2026-12-11 13:10:19
+2026-12-11,sidoarjokab,Kabupaten Sidoarjo,88,Pupuk ZA Non Subsidi,PUPUK,kg,11000,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,2,Beras Premium,BERAS,kg,15566,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,4,Beras Medium,BERAS,kg,12500,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,7,Gula Kristal Putih,GULA,kg,17933,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,10,Minyak Goreng Curah,MINYAK GORENG,kg,21166,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,92,Minyak Goreng Kemasan Premium,MINYAK GORENG,1 liter,22000,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,95,Minyak Goreng Kemasan Sederhana,MINYAK GORENG,1 liter,20000,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,96,Minyak Goreng MINYAKITA,MINYAK GORENG,1 liter,15633,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,12,Daging Sapi Paha Belakang,DAGING,kg,140000,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,13,Daging Ayam Ras,DAGING,kg,33000,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,14,Daging Ayam Kampung,DAGING,ekor,70000,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,16,Telur Ayam Ras,TELUR AYAM,kg,26000,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,17,Telur Ayam Kampung,TELUR AYAM,kg,63333,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,20,Susu Kental Manis Merk Bendera,SUSU,370 gr/kl,13000,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,21,Susu Kental Manis Merk Indomilk,SUSU,370 gr/kl,13000,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,23,Susu Bubuk Merk Bendera (Instant),SUSU,400 gr/dos,37000,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,24,Susu Bubuk Merk Indomilk (Instant),SUSU,400 gr/dos,37666,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,25,Jagung Pipilan Kering,JAGUNG PIPILAN KERING,kg,10833,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,27,Bata,GARAM BERYODIUM,buah,4666,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,28,Halus,GARAM BERYODIUM,kg,11333,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,30,Terigu Protein Sedang (Kemasan),TEPUNG TERIGU,kg,12166,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,32,Kedelai Impor,KACANG KEDELAI,kg,12666,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,33,Kedelai Lokal,KACANG KEDELAI,kg,11000,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,35,Indomie Rasa Kari Ayam,MIE INSTANT,bungkus,3000,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,37,Cabe Merah Keriting,CABE,kg,30000,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,38,Cabe Merah Besar,CABE,kg,36666,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,50,Cabe Rawit Merah,CABE,kg,65666,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,39,Bawang Merah,BAWANG,kg,32333,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,49,Bawang Putih Sinco/Honan,BAWANG,kg,28000,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,40,Ikan Asin Teri,IKAN ASIN TERI,kg,83333,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,41,KACANG HIJAU,KACANG HIJAU,kg,28333,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,42,KACANG TANAH,KACANG TANAH,kg,39666,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,43,KETELA POHON,KETELA POHON,kg,4833,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,44,KOL/KUBIS,SAYUR MAYUR,kg,11333,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,45,KENTANG,SAYUR MAYUR,kg,15333,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,46,Tomat Merah,SAYUR MAYUR,kg,14000,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,47,WORTEL,SAYUR MAYUR,kg,18333,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,48,BUNCIS,SAYUR MAYUR,kg,24666,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,54,Semen Gresik,SEMEN,40 kg,55000,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,55,Semen Tiga Roda,SEMEN,40 kg,49000,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,89,Semen Padang,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,90,Semen Tonasa,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,91,Semen Bosowa,SEMEN,40 kg,45500,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,93,Semen Dynamix,SEMEN,40 kg,45500,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,58,Ikan Bandeng,IKAN SEGAR,kg,43000,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,59,Ikan Kembung,IKAN SEGAR,kg,35666,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,61,Ikan Tuna,IKAN SEGAR,kg,34000,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,60,Ikan Tongkol,IKAN SEGAR,kg,35000,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,62,Ikan Cakalang,IKAN SEGAR,kg,31666,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,67,KAYU BALOK MERANTI (4 X 10),KAYU BALOK MERANTI (4 X 10),btg,70000,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,68,Papan Meranti (4m X 3cm X 20mm),PAPAN MERANTI (4M X 3CM X 20MM),lembar,82000,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,69,TRIPLEK (6MM),TRIPLEK (6MM),lembar,108333,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,71,Besi Beton 6 mm (12/9m),BESI BETON (SNI MURNI),btg,34333,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,72,Besi Beton 8 mm (12/9m),BESI BETON (SNI MURNI),btg,46000,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,73,Besi Beton 10 mm (12/9m),BESI BETON (SNI MURNI),btg,64333,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,74,Besi Beton 12 mm (12/9m),BESI BETON (SNI MURNI),btg,93000,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,81,Paku Ukuran 10Cm,PAKU,kg,19000,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,76,Paku Ukuran 2 Cm,PAKU,kg,19000,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,77,Paku Ukuran 3Cm,PAKU,kg,18666,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,78,Paku Ukuran 4Cm,PAKU,kg,18333,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,79,Paku Ukuran 5Cm,PAKU,kg,18666,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,80,Paku Ukuran 7Cm,PAKU,kg,19000,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,82,GAS ELPIGI 3 Kg,GAS ELPIGI 3 KG,kg,20000,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,84,Pupuk KCL Non Subsidi,PUPUK,kg,11000,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,85,Pupuk NPK Non Subsidi,PUPUK,kg,12000,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,86,Pupuk SP 35 Non Subsidi,PUPUK,kg,7666,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,87,Pupuk Urea Non Subsidi,PUPUK,kg,8666,2026-12-11 13:10:19
+2026-12-11,situbondokab,Kabupaten Situbondo,88,Pupuk ZA Non Subsidi,PUPUK,kg,7666,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,2,Beras Premium,BERAS,kg,15450,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,4,Beras Medium,BERAS,kg,13200,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,7,Gula Kristal Putih,GULA,kg,18000,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,10,Minyak Goreng Curah,MINYAK GORENG,kg,21000,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,92,Minyak Goreng Kemasan Premium,MINYAK GORENG,1 liter,23500,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,95,Minyak Goreng Kemasan Sederhana,MINYAK GORENG,1 liter,,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,96,Minyak Goreng MINYAKITA,MINYAK GORENG,1 liter,16850,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,12,Daging Sapi Paha Belakang,DAGING,kg,140000,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,13,Daging Ayam Ras,DAGING,kg,40000,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,14,Daging Ayam Kampung,DAGING,ekor,80000,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,16,Telur Ayam Ras,TELUR AYAM,kg,27500,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,17,Telur Ayam Kampung,TELUR AYAM,kg,48000,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,20,Susu Kental Manis Merk Bendera,SUSU,370 gr/kl,12250,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,21,Susu Kental Manis Merk Indomilk,SUSU,370 gr/kl,11750,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,23,Susu Bubuk Merk Bendera (Instant),SUSU,400 gr/dos,,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,24,Susu Bubuk Merk Indomilk (Instant),SUSU,400 gr/dos,,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,25,Jagung Pipilan Kering,JAGUNG PIPILAN KERING,kg,8000,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,27,Bata,GARAM BERYODIUM,buah,2250,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,28,Halus,GARAM BERYODIUM,kg,10000,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,30,Terigu Protein Sedang (Kemasan),TEPUNG TERIGU,kg,12250,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,32,Kedelai Impor,KACANG KEDELAI,kg,15500,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,33,Kedelai Lokal,KACANG KEDELAI,kg,,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,35,Indomie Rasa Kari Ayam,MIE INSTANT,bungkus,3500,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,37,Cabe Merah Keriting,CABE,kg,,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,38,Cabe Merah Besar,CABE,kg,40000,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,50,Cabe Rawit Merah,CABE,kg,75000,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,39,Bawang Merah,BAWANG,kg,35000,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,49,Bawang Putih Sinco/Honan,BAWANG,kg,27000,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,40,Ikan Asin Teri,IKAN ASIN TERI,kg,82500,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,41,KACANG HIJAU,KACANG HIJAU,kg,24000,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,42,KACANG TANAH,KACANG TANAH,kg,35000,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,43,KETELA POHON,KETELA POHON,kg,4000,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,44,KOL/KUBIS,SAYUR MAYUR,kg,11500,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,45,KENTANG,SAYUR MAYUR,kg,16000,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,46,Tomat Merah,SAYUR MAYUR,kg,13500,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,47,WORTEL,SAYUR MAYUR,kg,18000,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,48,BUNCIS,SAYUR MAYUR,kg,17500,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,54,Semen Gresik,SEMEN,40 kg,58500,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,55,Semen Tiga Roda,SEMEN,40 kg,52000,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,89,Semen Padang,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,90,Semen Tonasa,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,91,Semen Bosowa,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,93,Semen Dynamix,SEMEN,40 kg,52500,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,58,Ikan Bandeng,IKAN SEGAR,kg,42500,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,59,Ikan Kembung,IKAN SEGAR,kg,,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,61,Ikan Tuna,IKAN SEGAR,kg,,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,60,Ikan Tongkol,IKAN SEGAR,kg,40000,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,62,Ikan Cakalang,IKAN SEGAR,kg,,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,67,KAYU BALOK MERANTI (4 X 10),KAYU BALOK MERANTI (4 X 10),btg,145000,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,68,Papan Meranti (4m X 3cm X 20mm),PAPAN MERANTI (4M X 3CM X 20MM),lembar,110000,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,69,TRIPLEK (6MM),TRIPLEK (6MM),lembar,80000,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,71,Besi Beton 6 mm (12/9m),BESI BETON (SNI MURNI),btg,25000,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,72,Besi Beton 8 mm (12/9m),BESI BETON (SNI MURNI),btg,47500,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,73,Besi Beton 10 mm (12/9m),BESI BETON (SNI MURNI),btg,84000,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,74,Besi Beton 12 mm (12/9m),BESI BETON (SNI MURNI),btg,107500,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,81,Paku Ukuran 10Cm,PAKU,kg,19500,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,76,Paku Ukuran 2 Cm,PAKU,kg,20500,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,77,Paku Ukuran 3Cm,PAKU,kg,20500,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,78,Paku Ukuran 4Cm,PAKU,kg,20000,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,79,Paku Ukuran 5Cm,PAKU,kg,19500,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,80,Paku Ukuran 7Cm,PAKU,kg,19500,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,82,GAS ELPIGI 3 Kg,GAS ELPIGI 3 KG,kg,19500,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,84,Pupuk KCL Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,85,Pupuk NPK Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,86,Pupuk SP 35 Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,87,Pupuk Urea Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,sumenepkab,Kabupaten Sumenep,88,Pupuk ZA Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,2,Beras Premium,BERAS,kg,13950,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,4,Beras Medium,BERAS,kg,11600,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,7,Gula Kristal Putih,GULA,kg,17750,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,10,Minyak Goreng Curah,MINYAK GORENG,kg,21500,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,92,Minyak Goreng Kemasan Premium,MINYAK GORENG,1 liter,22500,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,95,Minyak Goreng Kemasan Sederhana,MINYAK GORENG,1 liter,18500,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,96,Minyak Goreng MINYAKITA,MINYAK GORENG,1 liter,15700,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,12,Daging Sapi Paha Belakang,DAGING,kg,140000,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,13,Daging Ayam Ras,DAGING,kg,35000,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,14,Daging Ayam Kampung,DAGING,ekor,71500,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,16,Telur Ayam Ras,TELUR AYAM,kg,25500,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,17,Telur Ayam Kampung,TELUR AYAM,kg,48500,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,20,Susu Kental Manis Merk Bendera,SUSU,370 gr/kl,12750,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,21,Susu Kental Manis Merk Indomilk,SUSU,370 gr/kl,12750,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,23,Susu Bubuk Merk Bendera (Instant),SUSU,400 gr/dos,41900,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,24,Susu Bubuk Merk Indomilk (Instant),SUSU,400 gr/dos,,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,25,Jagung Pipilan Kering,JAGUNG PIPILAN KERING,kg,7250,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,27,Bata,GARAM BERYODIUM,buah,2500,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,28,Halus,GARAM BERYODIUM,kg,8750,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,30,Terigu Protein Sedang (Kemasan),TEPUNG TERIGU,kg,12000,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,32,Kedelai Impor,KACANG KEDELAI,kg,11500,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,33,Kedelai Lokal,KACANG KEDELAI,kg,12750,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,35,Indomie Rasa Kari Ayam,MIE INSTANT,bungkus,3500,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,37,Cabe Merah Keriting,CABE,kg,48500,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,38,Cabe Merah Besar,CABE,kg,43000,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,50,Cabe Rawit Merah,CABE,kg,69000,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,39,Bawang Merah,BAWANG,kg,26000,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,49,Bawang Putih Sinco/Honan,BAWANG,kg,24000,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,40,Ikan Asin Teri,IKAN ASIN TERI,kg,55000,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,41,KACANG HIJAU,KACANG HIJAU,kg,28500,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,42,KACANG TANAH,KACANG TANAH,kg,43000,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,43,KETELA POHON,KETELA POHON,kg,3000,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,44,KOL/KUBIS,SAYUR MAYUR,kg,9500,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,45,KENTANG,SAYUR MAYUR,kg,14000,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,46,Tomat Merah,SAYUR MAYUR,kg,7000,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,47,WORTEL,SAYUR MAYUR,kg,12000,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,48,BUNCIS,SAYUR MAYUR,kg,10000,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,54,Semen Gresik,SEMEN,40 kg,60000,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,55,Semen Tiga Roda,SEMEN,40 kg,47000,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,89,Semen Padang,SEMEN,40 kg,57000,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,90,Semen Tonasa,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,91,Semen Bosowa,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,93,Semen Dynamix,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,58,Ikan Bandeng,IKAN SEGAR,kg,35000,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,59,Ikan Kembung,IKAN SEGAR,kg,33500,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,61,Ikan Tuna,IKAN SEGAR,kg,37500,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,60,Ikan Tongkol,IKAN SEGAR,kg,35000,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,62,Ikan Cakalang,IKAN SEGAR,kg,35000,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,67,KAYU BALOK MERANTI (4 X 10),KAYU BALOK MERANTI (4 X 10),btg,,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,68,Papan Meranti (4m X 3cm X 20mm),PAPAN MERANTI (4M X 3CM X 20MM),lembar,,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,69,TRIPLEK (6MM),TRIPLEK (6MM),lembar,,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,71,Besi Beton 6 mm (12/9m),BESI BETON (SNI MURNI),btg,,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,72,Besi Beton 8 mm (12/9m),BESI BETON (SNI MURNI),btg,,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,73,Besi Beton 10 mm (12/9m),BESI BETON (SNI MURNI),btg,,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,74,Besi Beton 12 mm (12/9m),BESI BETON (SNI MURNI),btg,,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,81,Paku Ukuran 10Cm,PAKU,kg,,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,76,Paku Ukuran 2 Cm,PAKU,kg,,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,77,Paku Ukuran 3Cm,PAKU,kg,,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,78,Paku Ukuran 4Cm,PAKU,kg,,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,79,Paku Ukuran 5Cm,PAKU,kg,,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,80,Paku Ukuran 7Cm,PAKU,kg,,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,82,GAS ELPIGI 3 Kg,GAS ELPIGI 3 KG,kg,18000,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,84,Pupuk KCL Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,85,Pupuk NPK Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,86,Pupuk SP 35 Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,87,Pupuk Urea Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,trenggalekkab,Kabupaten Trenggalek,88,Pupuk ZA Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,2,Beras Premium,BERAS,kg,14666,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,4,Beras Medium,BERAS,kg,13666,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,7,Gula Kristal Putih,GULA,kg,18000,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,10,Minyak Goreng Curah,MINYAK GORENG,kg,20000,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,92,Minyak Goreng Kemasan Premium,MINYAK GORENG,1 liter,22000,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,95,Minyak Goreng Kemasan Sederhana,MINYAK GORENG,1 liter,21333,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,96,Minyak Goreng MINYAKITA,MINYAK GORENG,1 liter,15700,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,12,Daging Sapi Paha Belakang,DAGING,kg,138333,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,13,Daging Ayam Ras,DAGING,kg,38000,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,14,Daging Ayam Kampung,DAGING,ekor,74998,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,16,Telur Ayam Ras,TELUR AYAM,kg,26833,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,17,Telur Ayam Kampung,TELUR AYAM,kg,41333,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,20,Susu Kental Manis Merk Bendera,SUSU,370 gr/kl,12166,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,21,Susu Kental Manis Merk Indomilk,SUSU,370 gr/kl,12166,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,23,Susu Bubuk Merk Bendera (Instant),SUSU,400 gr/dos,43333,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,24,Susu Bubuk Merk Indomilk (Instant),SUSU,400 gr/dos,40333,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,25,Jagung Pipilan Kering,JAGUNG PIPILAN KERING,kg,7833,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,27,Bata,GARAM BERYODIUM,buah,1000,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,28,Halus,GARAM BERYODIUM,kg,13000,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,30,Terigu Protein Sedang (Kemasan),TEPUNG TERIGU,kg,12166,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,32,Kedelai Impor,KACANG KEDELAI,kg,12333,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,33,Kedelai Lokal,KACANG KEDELAI,kg,,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,35,Indomie Rasa Kari Ayam,MIE INSTANT,bungkus,3166,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,37,Cabe Merah Keriting,CABE,kg,58000,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,38,Cabe Merah Besar,CABE,kg,30000,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,50,Cabe Rawit Merah,CABE,kg,73000,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,39,Bawang Merah,BAWANG,kg,29333,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,49,Bawang Putih Sinco/Honan,BAWANG,kg,28000,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,40,Ikan Asin Teri,IKAN ASIN TERI,kg,90000,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,41,KACANG HIJAU,KACANG HIJAU,kg,24666,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,42,KACANG TANAH,KACANG TANAH,kg,38666,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,43,KETELA POHON,KETELA POHON,kg,5333,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,44,KOL/KUBIS,SAYUR MAYUR,kg,10166,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,45,KENTANG,SAYUR MAYUR,kg,17833,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,46,Tomat Merah,SAYUR MAYUR,kg,10000,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,47,WORTEL,SAYUR MAYUR,kg,18500,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,48,BUNCIS,SAYUR MAYUR,kg,15333,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,54,Semen Gresik,SEMEN,40 kg,60666,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,55,Semen Tiga Roda,SEMEN,40 kg,50000,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,89,Semen Padang,SEMEN,40 kg,50000,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,90,Semen Tonasa,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,91,Semen Bosowa,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,93,Semen Dynamix,SEMEN,40 kg,50000,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,58,Ikan Bandeng,IKAN SEGAR,kg,38333,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,59,Ikan Kembung,IKAN SEGAR,kg,23333,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,61,Ikan Tuna,IKAN SEGAR,kg,55000,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,60,Ikan Tongkol,IKAN SEGAR,kg,35000,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,62,Ikan Cakalang,IKAN SEGAR,kg,46666,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,67,KAYU BALOK MERANTI (4 X 10),KAYU BALOK MERANTI (4 X 10),btg,130000,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,68,Papan Meranti (4m X 3cm X 20mm),PAPAN MERANTI (4M X 3CM X 20MM),lembar,195666,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,69,TRIPLEK (6MM),TRIPLEK (6MM),lembar,73000,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,71,Besi Beton 6 mm (12/9m),BESI BETON (SNI MURNI),btg,20000,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,72,Besi Beton 8 mm (12/9m),BESI BETON (SNI MURNI),btg,33666,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,73,Besi Beton 10 mm (12/9m),BESI BETON (SNI MURNI),btg,54000,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,74,Besi Beton 12 mm (12/9m),BESI BETON (SNI MURNI),btg,75333,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,81,Paku Ukuran 10Cm,PAKU,kg,18000,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,76,Paku Ukuran 2 Cm,PAKU,kg,20000,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,77,Paku Ukuran 3Cm,PAKU,kg,20000,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,78,Paku Ukuran 4Cm,PAKU,kg,19000,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,79,Paku Ukuran 5Cm,PAKU,kg,18000,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,80,Paku Ukuran 7Cm,PAKU,kg,18000,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,82,GAS ELPIGI 3 Kg,GAS ELPIGI 3 KG,kg,19000,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,84,Pupuk KCL Non Subsidi,PUPUK,kg,8000,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,85,Pupuk NPK Non Subsidi,PUPUK,kg,8600,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,86,Pupuk SP 35 Non Subsidi,PUPUK,kg,4700,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,87,Pupuk Urea Non Subsidi,PUPUK,kg,6600,2026-12-11 13:10:19
+2026-12-11,tubankab,Kabupaten Tuban,88,Pupuk ZA Non Subsidi,PUPUK,kg,6000,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,2,Beras Premium,BERAS,kg,15125,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,4,Beras Medium,BERAS,kg,13100,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,7,Gula Kristal Putih,GULA,kg,16875,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,10,Minyak Goreng Curah,MINYAK GORENG,kg,21750,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,92,Minyak Goreng Kemasan Premium,MINYAK GORENG,1 liter,23000,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,95,Minyak Goreng Kemasan Sederhana,MINYAK GORENG,1 liter,19250,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,96,Minyak Goreng MINYAKITA,MINYAK GORENG,1 liter,15700,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,12,Daging Sapi Paha Belakang,DAGING,kg,137500,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,13,Daging Ayam Ras,DAGING,kg,36250,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,14,Daging Ayam Kampung,DAGING,ekor,,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,16,Telur Ayam Ras,TELUR AYAM,kg,26000,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,17,Telur Ayam Kampung,TELUR AYAM,kg,,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,20,Susu Kental Manis Merk Bendera,SUSU,370 gr/kl,12250,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,21,Susu Kental Manis Merk Indomilk,SUSU,370 gr/kl,12750,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,23,Susu Bubuk Merk Bendera (Instant),SUSU,400 gr/dos,,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,24,Susu Bubuk Merk Indomilk (Instant),SUSU,400 gr/dos,,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,25,Jagung Pipilan Kering,JAGUNG PIPILAN KERING,kg,8000,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,27,Bata,GARAM BERYODIUM,buah,1350,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,28,Halus,GARAM BERYODIUM,kg,8750,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,30,Terigu Protein Sedang (Kemasan),TEPUNG TERIGU,kg,12000,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,32,Kedelai Impor,KACANG KEDELAI,kg,11625,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,33,Kedelai Lokal,KACANG KEDELAI,kg,10500,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,35,Indomie Rasa Kari Ayam,MIE INSTANT,bungkus,3150,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,37,Cabe Merah Keriting,CABE,kg,56000,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,38,Cabe Merah Besar,CABE,kg,43000,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,50,Cabe Rawit Merah,CABE,kg,71750,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,39,Bawang Merah,BAWANG,kg,31250,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,49,Bawang Putih Sinco/Honan,BAWANG,kg,27000,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,40,Ikan Asin Teri,IKAN ASIN TERI,kg,50250,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,41,KACANG HIJAU,KACANG HIJAU,kg,26750,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,42,KACANG TANAH,KACANG TANAH,kg,40250,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,43,KETELA POHON,KETELA POHON,kg,4250,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,44,KOL/KUBIS,SAYUR MAYUR,kg,14250,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,45,KENTANG,SAYUR MAYUR,kg,16500,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,46,Tomat Merah,SAYUR MAYUR,kg,11000,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,47,WORTEL,SAYUR MAYUR,kg,16250,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,48,BUNCIS,SAYUR MAYUR,kg,16750,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,54,Semen Gresik,SEMEN,40 kg,58500,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,55,Semen Tiga Roda,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,89,Semen Padang,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,90,Semen Tonasa,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,91,Semen Bosowa,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,93,Semen Dynamix,SEMEN,40 kg,51000,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,58,Ikan Bandeng,IKAN SEGAR,kg,29250,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,59,Ikan Kembung,IKAN SEGAR,kg,35000,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,61,Ikan Tuna,IKAN SEGAR,kg,41000,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,60,Ikan Tongkol,IKAN SEGAR,kg,38250,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,62,Ikan Cakalang,IKAN SEGAR,kg,45750,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,67,KAYU BALOK MERANTI (4 X 10),KAYU BALOK MERANTI (4 X 10),btg,83333,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,68,Papan Meranti (4m X 3cm X 20mm),PAPAN MERANTI (4M X 3CM X 20MM),lembar,75666,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,69,TRIPLEK (6MM),TRIPLEK (6MM),lembar,81000,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,71,Besi Beton 6 mm (12/9m),BESI BETON (SNI MURNI),btg,27000,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,72,Besi Beton 8 mm (12/9m),BESI BETON (SNI MURNI),btg,39666,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,73,Besi Beton 10 mm (12/9m),BESI BETON (SNI MURNI),btg,62000,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,74,Besi Beton 12 mm (12/9m),BESI BETON (SNI MURNI),btg,91666,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,81,Paku Ukuran 10Cm,PAKU,kg,14750,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,76,Paku Ukuran 2 Cm,PAKU,kg,16750,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,77,Paku Ukuran 3Cm,PAKU,kg,17000,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,78,Paku Ukuran 4Cm,PAKU,kg,16250,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,79,Paku Ukuran 5Cm,PAKU,kg,16250,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,80,Paku Ukuran 7Cm,PAKU,kg,17500,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,82,GAS ELPIGI 3 Kg,GAS ELPIGI 3 KG,kg,19500,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,84,Pupuk KCL Non Subsidi,PUPUK,kg,6675,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,85,Pupuk NPK Non Subsidi,PUPUK,kg,8025,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,86,Pupuk SP 35 Non Subsidi,PUPUK,kg,6275,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,87,Pupuk Urea Non Subsidi,PUPUK,kg,6975,2026-12-11 13:10:19
+2026-12-11,tulungagungkab,Kabupaten Tulungagung,88,Pupuk ZA Non Subsidi,PUPUK,kg,6225,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,2,Beras Premium,BERAS,kg,16375,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,4,Beras Medium,BERAS,kg,13550,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,7,Gula Kristal Putih,GULA,kg,18000,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,10,Minyak Goreng Curah,MINYAK GORENG,kg,,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,92,Minyak Goreng Kemasan Premium,MINYAK GORENG,1 liter,22700,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,95,Minyak Goreng Kemasan Sederhana,MINYAK GORENG,1 liter,20000,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,96,Minyak Goreng MINYAKITA,MINYAK GORENG,1 liter,17066,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,12,Daging Sapi Paha Belakang,DAGING,kg,138750,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,13,Daging Ayam Ras,DAGING,kg,37000,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,14,Daging Ayam Kampung,DAGING,ekor,64500,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,16,Telur Ayam Ras,TELUR AYAM,kg,26250,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,17,Telur Ayam Kampung,TELUR AYAM,kg,50250,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,20,Susu Kental Manis Merk Bendera,SUSU,370 gr/kl,14000,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,21,Susu Kental Manis Merk Indomilk,SUSU,370 gr/kl,13500,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,23,Susu Bubuk Merk Bendera (Instant),SUSU,400 gr/dos,47000,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,24,Susu Bubuk Merk Indomilk (Instant),SUSU,400 gr/dos,47750,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,25,Jagung Pipilan Kering,JAGUNG PIPILAN KERING,kg,9000,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,27,Bata,GARAM BERYODIUM,buah,2250,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,28,Halus,GARAM BERYODIUM,kg,10000,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,30,Terigu Protein Sedang (Kemasan),TEPUNG TERIGU,kg,13500,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,32,Kedelai Impor,KACANG KEDELAI,kg,13750,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,33,Kedelai Lokal,KACANG KEDELAI,kg,8750,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,35,Indomie Rasa Kari Ayam,MIE INSTANT,bungkus,3375,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,37,Cabe Merah Keriting,CABE,kg,49875,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,38,Cabe Merah Besar,CABE,kg,42000,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,50,Cabe Rawit Merah,CABE,kg,60000,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,39,Bawang Merah,BAWANG,kg,30500,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,49,Bawang Putih Sinco/Honan,BAWANG,kg,32500,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,40,Ikan Asin Teri,IKAN ASIN TERI,kg,91250,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,41,KACANG HIJAU,KACANG HIJAU,kg,31500,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,42,KACANG TANAH,KACANG TANAH,kg,42250,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,43,KETELA POHON,KETELA POHON,kg,7375,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,44,KOL/KUBIS,SAYUR MAYUR,kg,11500,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,45,KENTANG,SAYUR MAYUR,kg,18500,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,46,Tomat Merah,SAYUR MAYUR,kg,14250,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,47,WORTEL,SAYUR MAYUR,kg,18250,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,48,BUNCIS,SAYUR MAYUR,kg,18500,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,54,Semen Gresik,SEMEN,40 kg,60250,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,55,Semen Tiga Roda,SEMEN,40 kg,54666,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,89,Semen Padang,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,90,Semen Tonasa,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,91,Semen Bosowa,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,93,Semen Dynamix,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,58,Ikan Bandeng,IKAN SEGAR,kg,37750,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,59,Ikan Kembung,IKAN SEGAR,kg,38000,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,61,Ikan Tuna,IKAN SEGAR,kg,40000,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,60,Ikan Tongkol,IKAN SEGAR,kg,37000,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,62,Ikan Cakalang,IKAN SEGAR,kg,38500,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,67,KAYU BALOK MERANTI (4 X 10),KAYU BALOK MERANTI (4 X 10),btg,105000,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,68,Papan Meranti (4m X 3cm X 20mm),PAPAN MERANTI (4M X 3CM X 20MM),lembar,121750,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,69,TRIPLEK (6MM),TRIPLEK (6MM),lembar,86250,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,71,Besi Beton 6 mm (12/9m),BESI BETON (SNI MURNI),btg,32500,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,72,Besi Beton 8 mm (12/9m),BESI BETON (SNI MURNI),btg,48500,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,73,Besi Beton 10 mm (12/9m),BESI BETON (SNI MURNI),btg,73500,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,74,Besi Beton 12 mm (12/9m),BESI BETON (SNI MURNI),btg,108750,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,81,Paku Ukuran 10Cm,PAKU,kg,22000,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,76,Paku Ukuran 2 Cm,PAKU,kg,22250,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,77,Paku Ukuran 3Cm,PAKU,kg,21500,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,78,Paku Ukuran 4Cm,PAKU,kg,20750,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,79,Paku Ukuran 5Cm,PAKU,kg,20500,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,80,Paku Ukuran 7Cm,PAKU,kg,20250,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,82,GAS ELPIGI 3 Kg,GAS ELPIGI 3 KG,kg,20750,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,84,Pupuk KCL Non Subsidi,PUPUK,kg,11750,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,85,Pupuk NPK Non Subsidi,PUPUK,kg,16525,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,86,Pupuk SP 35 Non Subsidi,PUPUK,kg,12000,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,87,Pupuk Urea Non Subsidi,PUPUK,kg,12875,2026-12-11 13:10:19
+2026-12-11,batukota,Kota Batu,88,Pupuk ZA Non Subsidi,PUPUK,kg,9875,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,2,Beras Premium,BERAS,kg,14900,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,4,Beras Medium,BERAS,kg,13500,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,7,Gula Kristal Putih,GULA,kg,18000,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,10,Minyak Goreng Curah,MINYAK GORENG,kg,19500,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,92,Minyak Goreng Kemasan Premium,MINYAK GORENG,1 liter,22000,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,95,Minyak Goreng Kemasan Sederhana,MINYAK GORENG,1 liter,,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,96,Minyak Goreng MINYAKITA,MINYAK GORENG,1 liter,15700,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,12,Daging Sapi Paha Belakang,DAGING,kg,140000,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,13,Daging Ayam Ras,DAGING,kg,38000,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,14,Daging Ayam Kampung,DAGING,ekor,,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,16,Telur Ayam Ras,TELUR AYAM,kg,26000,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,17,Telur Ayam Kampung,TELUR AYAM,kg,,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,20,Susu Kental Manis Merk Bendera,SUSU,370 gr/kl,12500,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,21,Susu Kental Manis Merk Indomilk,SUSU,370 gr/kl,12500,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,23,Susu Bubuk Merk Bendera (Instant),SUSU,400 gr/dos,,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,24,Susu Bubuk Merk Indomilk (Instant),SUSU,400 gr/dos,,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,25,Jagung Pipilan Kering,JAGUNG PIPILAN KERING,kg,8000,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,27,Bata,GARAM BERYODIUM,buah,800,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,28,Halus,GARAM BERYODIUM,kg,10000,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,30,Terigu Protein Sedang (Kemasan),TEPUNG TERIGU,kg,12000,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,32,Kedelai Impor,KACANG KEDELAI,kg,13000,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,33,Kedelai Lokal,KACANG KEDELAI,kg,,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,35,Indomie Rasa Kari Ayam,MIE INSTANT,bungkus,3500,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,37,Cabe Merah Keriting,CABE,kg,50000,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,38,Cabe Merah Besar,CABE,kg,40000,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,50,Cabe Rawit Merah,CABE,kg,70000,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,39,Bawang Merah,BAWANG,kg,32000,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,49,Bawang Putih Sinco/Honan,BAWANG,kg,28000,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,40,Ikan Asin Teri,IKAN ASIN TERI,kg,70000,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,41,KACANG HIJAU,KACANG HIJAU,kg,30000,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,42,KACANG TANAH,KACANG TANAH,kg,44000,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,43,KETELA POHON,KETELA POHON,kg,5000,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,44,KOL/KUBIS,SAYUR MAYUR,kg,15000,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,45,KENTANG,SAYUR MAYUR,kg,16000,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,46,Tomat Merah,SAYUR MAYUR,kg,9000,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,47,WORTEL,SAYUR MAYUR,kg,16000,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,48,BUNCIS,SAYUR MAYUR,kg,15000,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,54,Semen Gresik,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,55,Semen Tiga Roda,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,89,Semen Padang,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,90,Semen Tonasa,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,91,Semen Bosowa,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,93,Semen Dynamix,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,58,Ikan Bandeng,IKAN SEGAR,kg,38000,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,59,Ikan Kembung,IKAN SEGAR,kg,40000,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,61,Ikan Tuna,IKAN SEGAR,kg,40000,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,60,Ikan Tongkol,IKAN SEGAR,kg,40000,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,62,Ikan Cakalang,IKAN SEGAR,kg,40000,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,67,KAYU BALOK MERANTI (4 X 10),KAYU BALOK MERANTI (4 X 10),btg,,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,68,Papan Meranti (4m X 3cm X 20mm),PAPAN MERANTI (4M X 3CM X 20MM),lembar,,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,69,TRIPLEK (6MM),TRIPLEK (6MM),lembar,,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,71,Besi Beton 6 mm (12/9m),BESI BETON (SNI MURNI),btg,,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,72,Besi Beton 8 mm (12/9m),BESI BETON (SNI MURNI),btg,,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,73,Besi Beton 10 mm (12/9m),BESI BETON (SNI MURNI),btg,,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,74,Besi Beton 12 mm (12/9m),BESI BETON (SNI MURNI),btg,,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,81,Paku Ukuran 10Cm,PAKU,kg,,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,76,Paku Ukuran 2 Cm,PAKU,kg,,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,77,Paku Ukuran 3Cm,PAKU,kg,,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,78,Paku Ukuran 4Cm,PAKU,kg,,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,79,Paku Ukuran 5Cm,PAKU,kg,,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,80,Paku Ukuran 7Cm,PAKU,kg,,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,82,GAS ELPIGI 3 Kg,GAS ELPIGI 3 KG,kg,,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,84,Pupuk KCL Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,85,Pupuk NPK Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,86,Pupuk SP 35 Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,87,Pupuk Urea Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,blitarkota,Kota Blitar,88,Pupuk ZA Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,2,Beras Premium,BERAS,kg,15233,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,4,Beras Medium,BERAS,kg,13033,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,7,Gula Kristal Putih,GULA,kg,19000,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,10,Minyak Goreng Curah,MINYAK GORENG,kg,21333,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,92,Minyak Goreng Kemasan Premium,MINYAK GORENG,1 liter,23000,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,95,Minyak Goreng Kemasan Sederhana,MINYAK GORENG,1 liter,19000,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,96,Minyak Goreng MINYAKITA,MINYAK GORENG,1 liter,15700,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,12,Daging Sapi Paha Belakang,DAGING,kg,133333,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,13,Daging Ayam Ras,DAGING,kg,35666,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,14,Daging Ayam Kampung,DAGING,ekor,73333,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,16,Telur Ayam Ras,TELUR AYAM,kg,26666,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,17,Telur Ayam Kampung,TELUR AYAM,kg,46666,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,20,Susu Kental Manis Merk Bendera,SUSU,370 gr/kl,,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,21,Susu Kental Manis Merk Indomilk,SUSU,370 gr/kl,12000,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,23,Susu Bubuk Merk Bendera (Instant),SUSU,400 gr/dos,,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,24,Susu Bubuk Merk Indomilk (Instant),SUSU,400 gr/dos,,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,25,Jagung Pipilan Kering,JAGUNG PIPILAN KERING,kg,7250,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,27,Bata,GARAM BERYODIUM,buah,1000,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,28,Halus,GARAM BERYODIUM,kg,8333,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,30,Terigu Protein Sedang (Kemasan),TEPUNG TERIGU,kg,12166,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,32,Kedelai Impor,KACANG KEDELAI,kg,13500,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,33,Kedelai Lokal,KACANG KEDELAI,kg,17000,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,35,Indomie Rasa Kari Ayam,MIE INSTANT,bungkus,3000,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,37,Cabe Merah Keriting,CABE,kg,61000,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,38,Cabe Merah Besar,CABE,kg,42333,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,50,Cabe Rawit Merah,CABE,kg,73666,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,39,Bawang Merah,BAWANG,kg,32000,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,49,Bawang Putih Sinco/Honan,BAWANG,kg,27000,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,40,Ikan Asin Teri,IKAN ASIN TERI,kg,83333,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,41,KACANG HIJAU,KACANG HIJAU,kg,28333,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,42,KACANG TANAH,KACANG TANAH,kg,43666,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,43,KETELA POHON,KETELA POHON,kg,6000,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,44,KOL/KUBIS,SAYUR MAYUR,kg,15000,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,45,KENTANG,SAYUR MAYUR,kg,16333,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,46,Tomat Merah,SAYUR MAYUR,kg,12333,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,47,WORTEL,SAYUR MAYUR,kg,17333,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,48,BUNCIS,SAYUR MAYUR,kg,19333,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,54,Semen Gresik,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,55,Semen Tiga Roda,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,89,Semen Padang,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,90,Semen Tonasa,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,91,Semen Bosowa,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,93,Semen Dynamix,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,58,Ikan Bandeng,IKAN SEGAR,kg,40000,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,59,Ikan Kembung,IKAN SEGAR,kg,45000,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,61,Ikan Tuna,IKAN SEGAR,kg,48334,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,60,Ikan Tongkol,IKAN SEGAR,kg,43333,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,62,Ikan Cakalang,IKAN SEGAR,kg,43333,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,67,KAYU BALOK MERANTI (4 X 10),KAYU BALOK MERANTI (4 X 10),btg,,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,68,Papan Meranti (4m X 3cm X 20mm),PAPAN MERANTI (4M X 3CM X 20MM),lembar,,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,69,TRIPLEK (6MM),TRIPLEK (6MM),lembar,,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,71,Besi Beton 6 mm (12/9m),BESI BETON (SNI MURNI),btg,,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,72,Besi Beton 8 mm (12/9m),BESI BETON (SNI MURNI),btg,,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,73,Besi Beton 10 mm (12/9m),BESI BETON (SNI MURNI),btg,,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,74,Besi Beton 12 mm (12/9m),BESI BETON (SNI MURNI),btg,,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,81,Paku Ukuran 10Cm,PAKU,kg,,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,76,Paku Ukuran 2 Cm,PAKU,kg,,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,77,Paku Ukuran 3Cm,PAKU,kg,,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,78,Paku Ukuran 4Cm,PAKU,kg,,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,79,Paku Ukuran 5Cm,PAKU,kg,,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,80,Paku Ukuran 7Cm,PAKU,kg,,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,82,GAS ELPIGI 3 Kg,GAS ELPIGI 3 KG,kg,20333,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,84,Pupuk KCL Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,85,Pupuk NPK Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,86,Pupuk SP 35 Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,87,Pupuk Urea Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,kedirikota,Kota Kediri,88,Pupuk ZA Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,2,Beras Premium,BERAS,kg,14833,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,4,Beras Medium,BERAS,kg,13500,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,7,Gula Kristal Putih,GULA,kg,17000,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,10,Minyak Goreng Curah,MINYAK GORENG,kg,18833,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,92,Minyak Goreng Kemasan Premium,MINYAK GORENG,1 liter,21833,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,95,Minyak Goreng Kemasan Sederhana,MINYAK GORENG,1 liter,17233,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,96,Minyak Goreng MINYAKITA,MINYAK GORENG,1 liter,15700,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,12,Daging Sapi Paha Belakang,DAGING,kg,143333,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,13,Daging Ayam Ras,DAGING,kg,38000,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,14,Daging Ayam Kampung,DAGING,ekor,56666,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,16,Telur Ayam Ras,TELUR AYAM,kg,25666,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,17,Telur Ayam Kampung,TELUR AYAM,kg,45000,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,20,Susu Kental Manis Merk Bendera,SUSU,370 gr/kl,12666,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,21,Susu Kental Manis Merk Indomilk,SUSU,370 gr/kl,12666,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,23,Susu Bubuk Merk Bendera (Instant),SUSU,400 gr/dos,,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,24,Susu Bubuk Merk Indomilk (Instant),SUSU,400 gr/dos,,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,25,Jagung Pipilan Kering,JAGUNG PIPILAN KERING,kg,10333,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,27,Bata,GARAM BERYODIUM,buah,2000,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,28,Halus,GARAM BERYODIUM,kg,9333,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,30,Terigu Protein Sedang (Kemasan),TEPUNG TERIGU,kg,11666,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,32,Kedelai Impor,KACANG KEDELAI,kg,12666,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,33,Kedelai Lokal,KACANG KEDELAI,kg,11333,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,35,Indomie Rasa Kari Ayam,MIE INSTANT,bungkus,3500,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,37,Cabe Merah Keriting,CABE,kg,56666,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,38,Cabe Merah Besar,CABE,kg,46000,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,50,Cabe Rawit Merah,CABE,kg,66666,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,39,Bawang Merah,BAWANG,kg,30666,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,49,Bawang Putih Sinco/Honan,BAWANG,kg,31666,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,40,Ikan Asin Teri,IKAN ASIN TERI,kg,110000,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,41,KACANG HIJAU,KACANG HIJAU,kg,30333,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,42,KACANG TANAH,KACANG TANAH,kg,43666,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,43,KETELA POHON,KETELA POHON,kg,5000,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,44,KOL/KUBIS,SAYUR MAYUR,kg,12666,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,45,KENTANG,SAYUR MAYUR,kg,16333,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,46,Tomat Merah,SAYUR MAYUR,kg,13333,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,47,WORTEL,SAYUR MAYUR,kg,16000,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,48,BUNCIS,SAYUR MAYUR,kg,13666,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,54,Semen Gresik,SEMEN,40 kg,58333,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,55,Semen Tiga Roda,SEMEN,40 kg,53666,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,89,Semen Padang,SEMEN,40 kg,49333,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,90,Semen Tonasa,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,91,Semen Bosowa,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,93,Semen Dynamix,SEMEN,40 kg,54000,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,58,Ikan Bandeng,IKAN SEGAR,kg,32000,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,59,Ikan Kembung,IKAN SEGAR,kg,33333,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,61,Ikan Tuna,IKAN SEGAR,kg,36000,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,60,Ikan Tongkol,IKAN SEGAR,kg,30666,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,62,Ikan Cakalang,IKAN SEGAR,kg,31333,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,67,KAYU BALOK MERANTI (4 X 10),KAYU BALOK MERANTI (4 X 10),btg,99666,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,68,Papan Meranti (4m X 3cm X 20mm),PAPAN MERANTI (4M X 3CM X 20MM),lembar,103666,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,69,TRIPLEK (6MM),TRIPLEK (6MM),lembar,77000,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,71,Besi Beton 6 mm (12/9m),BESI BETON (SNI MURNI),btg,30000,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,72,Besi Beton 8 mm (12/9m),BESI BETON (SNI MURNI),btg,45333,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,73,Besi Beton 10 mm (12/9m),BESI BETON (SNI MURNI),btg,69333,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,74,Besi Beton 12 mm (12/9m),BESI BETON (SNI MURNI),btg,93666,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,81,Paku Ukuran 10Cm,PAKU,kg,17666,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,76,Paku Ukuran 2 Cm,PAKU,kg,18500,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,77,Paku Ukuran 3Cm,PAKU,kg,18500,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,78,Paku Ukuran 4Cm,PAKU,kg,18166,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,79,Paku Ukuran 5Cm,PAKU,kg,17833,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,80,Paku Ukuran 7Cm,PAKU,kg,17666,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,82,GAS ELPIGI 3 Kg,GAS ELPIGI 3 KG,kg,20666,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,84,Pupuk KCL Non Subsidi,PUPUK,kg,7333,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,85,Pupuk NPK Non Subsidi,PUPUK,kg,8000,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,86,Pupuk SP 35 Non Subsidi,PUPUK,kg,5333,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,87,Pupuk Urea Non Subsidi,PUPUK,kg,5166,2026-12-11 13:10:19
+2026-12-11,madiunkota,Kota Madiun,88,Pupuk ZA Non Subsidi,PUPUK,kg,4833,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,2,Beras Premium,BERAS,kg,16100,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,4,Beras Medium,BERAS,kg,12550,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,7,Gula Kristal Putih,GULA,kg,17866,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,10,Minyak Goreng Curah,MINYAK GORENG,kg,19250,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,92,Minyak Goreng Kemasan Premium,MINYAK GORENG,1 liter,23250,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,95,Minyak Goreng Kemasan Sederhana,MINYAK GORENG,1 liter,20333,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,96,Minyak Goreng MINYAKITA,MINYAK GORENG,1 liter,17033,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,12,Daging Sapi Paha Belakang,DAGING,kg,149666,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,13,Daging Ayam Ras,DAGING,kg,36666,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,14,Daging Ayam Kampung,DAGING,ekor,62833,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,16,Telur Ayam Ras,TELUR AYAM,kg,26250,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,17,Telur Ayam Kampung,TELUR AYAM,kg,58833,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,20,Susu Kental Manis Merk Bendera,SUSU,370 gr/kl,12833,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,21,Susu Kental Manis Merk Indomilk,SUSU,370 gr/kl,13333,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,23,Susu Bubuk Merk Bendera (Instant),SUSU,400 gr/dos,46333,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,24,Susu Bubuk Merk Indomilk (Instant),SUSU,400 gr/dos,47000,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,25,Jagung Pipilan Kering,JAGUNG PIPILAN KERING,kg,8833,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,27,Bata,GARAM BERYODIUM,buah,1050,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,28,Halus,GARAM BERYODIUM,kg,8833,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,30,Terigu Protein Sedang (Kemasan),TEPUNG TERIGU,kg,13333,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,32,Kedelai Impor,KACANG KEDELAI,kg,15500,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,33,Kedelai Lokal,KACANG KEDELAI,kg,13750,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,35,Indomie Rasa Kari Ayam,MIE INSTANT,bungkus,3500,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,37,Cabe Merah Keriting,CABE,kg,60500,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,38,Cabe Merah Besar,CABE,kg,44333,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,50,Cabe Rawit Merah,CABE,kg,66333,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,39,Bawang Merah,BAWANG,kg,33833,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,49,Bawang Putih Sinco/Honan,BAWANG,kg,28333,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,40,Ikan Asin Teri,IKAN ASIN TERI,kg,95166,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,41,KACANG HIJAU,KACANG HIJAU,kg,27500,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,42,KACANG TANAH,KACANG TANAH,kg,38333,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,43,KETELA POHON,KETELA POHON,kg,7833,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,44,KOL/KUBIS,SAYUR MAYUR,kg,10500,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,45,KENTANG,SAYUR MAYUR,kg,15666,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,46,Tomat Merah,SAYUR MAYUR,kg,10666,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,47,WORTEL,SAYUR MAYUR,kg,14500,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,48,BUNCIS,SAYUR MAYUR,kg,17500,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,54,Semen Gresik,SEMEN,40 kg,52000,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,55,Semen Tiga Roda,SEMEN,40 kg,52000,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,89,Semen Padang,SEMEN,40 kg,51333,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,90,Semen Tonasa,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,91,Semen Bosowa,SEMEN,40 kg,50000,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,93,Semen Dynamix,SEMEN,40 kg,49666,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,58,Ikan Bandeng,IKAN SEGAR,kg,36333,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,59,Ikan Kembung,IKAN SEGAR,kg,38000,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,61,Ikan Tuna,IKAN SEGAR,kg,46333,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,60,Ikan Tongkol,IKAN SEGAR,kg,38000,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,62,Ikan Cakalang,IKAN SEGAR,kg,38166,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,67,KAYU BALOK MERANTI (4 X 10),KAYU BALOK MERANTI (4 X 10),btg,93666,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,68,Papan Meranti (4m X 3cm X 20mm),PAPAN MERANTI (4M X 3CM X 20MM),lembar,107666,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,69,TRIPLEK (6MM),TRIPLEK (6MM),lembar,76166,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,71,Besi Beton 6 mm (12/9m),BESI BETON (SNI MURNI),btg,25666,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,72,Besi Beton 8 mm (12/9m),BESI BETON (SNI MURNI),btg,34666,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,73,Besi Beton 10 mm (12/9m),BESI BETON (SNI MURNI),btg,52166,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,74,Besi Beton 12 mm (12/9m),BESI BETON (SNI MURNI),btg,73666,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,81,Paku Ukuran 10Cm,PAKU,kg,21500,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,76,Paku Ukuran 2 Cm,PAKU,kg,17000,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,77,Paku Ukuran 3Cm,PAKU,kg,22333,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,78,Paku Ukuran 4Cm,PAKU,kg,22500,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,79,Paku Ukuran 5Cm,PAKU,kg,16000,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,80,Paku Ukuran 7Cm,PAKU,kg,16833,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,82,GAS ELPIGI 3 Kg,GAS ELPIGI 3 KG,kg,20666,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,84,Pupuk KCL Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,85,Pupuk NPK Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,86,Pupuk SP 35 Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,87,Pupuk Urea Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,malangkota,Kota Malang,88,Pupuk ZA Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,2,Beras Premium,BERAS,kg,14900,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,4,Beras Medium,BERAS,kg,13050,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,7,Gula Kristal Putih,GULA,kg,18400,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,10,Minyak Goreng Curah,MINYAK GORENG,kg,21000,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,92,Minyak Goreng Kemasan Premium,MINYAK GORENG,1 liter,23000,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,95,Minyak Goreng Kemasan Sederhana,MINYAK GORENG,1 liter,15500,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,96,Minyak Goreng MINYAKITA,MINYAK GORENG,1 liter,15700,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,12,Daging Sapi Paha Belakang,DAGING,kg,136000,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,13,Daging Ayam Ras,DAGING,kg,37000,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,14,Daging Ayam Kampung,DAGING,ekor,70000,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,16,Telur Ayam Ras,TELUR AYAM,kg,26500,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,17,Telur Ayam Kampung,TELUR AYAM,kg,42500,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,20,Susu Kental Manis Merk Bendera,SUSU,370 gr/kl,12500,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,21,Susu Kental Manis Merk Indomilk,SUSU,370 gr/kl,12000,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,23,Susu Bubuk Merk Bendera (Instant),SUSU,400 gr/dos,,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,24,Susu Bubuk Merk Indomilk (Instant),SUSU,400 gr/dos,,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,25,Jagung Pipilan Kering,JAGUNG PIPILAN KERING,kg,7000,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,27,Bata,GARAM BERYODIUM,buah,450,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,28,Halus,GARAM BERYODIUM,kg,10000,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,30,Terigu Protein Sedang (Kemasan),TEPUNG TERIGU,kg,13000,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,32,Kedelai Impor,KACANG KEDELAI,kg,12000,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,33,Kedelai Lokal,KACANG KEDELAI,kg,11000,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,35,Indomie Rasa Kari Ayam,MIE INSTANT,bungkus,3500,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,37,Cabe Merah Keriting,CABE,kg,60000,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,38,Cabe Merah Besar,CABE,kg,40500,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,50,Cabe Rawit Merah,CABE,kg,71000,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,39,Bawang Merah,BAWANG,kg,30500,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,49,Bawang Putih Sinco/Honan,BAWANG,kg,28000,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,40,Ikan Asin Teri,IKAN ASIN TERI,kg,70000,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,41,KACANG HIJAU,KACANG HIJAU,kg,23500,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,42,KACANG TANAH,KACANG TANAH,kg,40000,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,43,KETELA POHON,KETELA POHON,kg,5750,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,44,KOL/KUBIS,SAYUR MAYUR,kg,13500,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,45,KENTANG,SAYUR MAYUR,kg,18000,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,46,Tomat Merah,SAYUR MAYUR,kg,13500,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,47,WORTEL,SAYUR MAYUR,kg,16500,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,48,BUNCIS,SAYUR MAYUR,kg,18000,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,54,Semen Gresik,SEMEN,40 kg,60000,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,55,Semen Tiga Roda,SEMEN,40 kg,58000,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,89,Semen Padang,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,90,Semen Tonasa,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,91,Semen Bosowa,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,93,Semen Dynamix,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,58,Ikan Bandeng,IKAN SEGAR,kg,42000,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,59,Ikan Kembung,IKAN SEGAR,kg,56000,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,61,Ikan Tuna,IKAN SEGAR,kg,,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,60,Ikan Tongkol,IKAN SEGAR,kg,47500,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,62,Ikan Cakalang,IKAN SEGAR,kg,,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,67,KAYU BALOK MERANTI (4 X 10),KAYU BALOK MERANTI (4 X 10),btg,90000,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,68,Papan Meranti (4m X 3cm X 20mm),PAPAN MERANTI (4M X 3CM X 20MM),lembar,115000,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,69,TRIPLEK (6MM),TRIPLEK (6MM),lembar,62500,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,71,Besi Beton 6 mm (12/9m),BESI BETON (SNI MURNI),btg,35000,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,72,Besi Beton 8 mm (12/9m),BESI BETON (SNI MURNI),btg,56500,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,73,Besi Beton 10 mm (12/9m),BESI BETON (SNI MURNI),btg,86500,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,74,Besi Beton 12 mm (12/9m),BESI BETON (SNI MURNI),btg,115000,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,81,Paku Ukuran 10Cm,PAKU,kg,20000,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,76,Paku Ukuran 2 Cm,PAKU,kg,20000,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,77,Paku Ukuran 3Cm,PAKU,kg,20000,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,78,Paku Ukuran 4Cm,PAKU,kg,20000,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,79,Paku Ukuran 5Cm,PAKU,kg,20000,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,80,Paku Ukuran 7Cm,PAKU,kg,20000,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,82,GAS ELPIGI 3 Kg,GAS ELPIGI 3 KG,kg,20000,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,84,Pupuk KCL Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,85,Pupuk NPK Non Subsidi,PUPUK,kg,15200,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,86,Pupuk SP 35 Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,87,Pupuk Urea Non Subsidi,PUPUK,kg,10000,2026-12-11 13:10:19
+2026-12-11,mojokertokota,Kota Mojokerto,88,Pupuk ZA Non Subsidi,PUPUK,kg,6000,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,2,Beras Premium,BERAS,kg,14700,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,4,Beras Medium,BERAS,kg,13300,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,7,Gula Kristal Putih,GULA,kg,17250,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,10,Minyak Goreng Curah,MINYAK GORENG,kg,22000,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,92,Minyak Goreng Kemasan Premium,MINYAK GORENG,1 liter,22000,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,95,Minyak Goreng Kemasan Sederhana,MINYAK GORENG,1 liter,20000,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,96,Minyak Goreng MINYAKITA,MINYAK GORENG,1 liter,15700,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,12,Daging Sapi Paha Belakang,DAGING,kg,145000,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,13,Daging Ayam Ras,DAGING,kg,37000,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,14,Daging Ayam Kampung,DAGING,ekor,65000,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,16,Telur Ayam Ras,TELUR AYAM,kg,24000,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,17,Telur Ayam Kampung,TELUR AYAM,kg,59000,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,20,Susu Kental Manis Merk Bendera,SUSU,370 gr/kl,10500,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,21,Susu Kental Manis Merk Indomilk,SUSU,370 gr/kl,,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,23,Susu Bubuk Merk Bendera (Instant),SUSU,400 gr/dos,,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,24,Susu Bubuk Merk Indomilk (Instant),SUSU,400 gr/dos,,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,25,Jagung Pipilan Kering,JAGUNG PIPILAN KERING,kg,8950,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,27,Bata,GARAM BERYODIUM,buah,500,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,28,Halus,GARAM BERYODIUM,kg,9000,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,30,Terigu Protein Sedang (Kemasan),TEPUNG TERIGU,kg,11000,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,32,Kedelai Impor,KACANG KEDELAI,kg,15000,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,33,Kedelai Lokal,KACANG KEDELAI,kg,10500,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,35,Indomie Rasa Kari Ayam,MIE INSTANT,bungkus,2850,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,37,Cabe Merah Keriting,CABE,kg,,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,38,Cabe Merah Besar,CABE,kg,32000,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,50,Cabe Rawit Merah,CABE,kg,64500,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,39,Bawang Merah,BAWANG,kg,26000,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,49,Bawang Putih Sinco/Honan,BAWANG,kg,26000,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,40,Ikan Asin Teri,IKAN ASIN TERI,kg,60000,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,41,KACANG HIJAU,KACANG HIJAU,kg,25500,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,42,KACANG TANAH,KACANG TANAH,kg,38000,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,43,KETELA POHON,KETELA POHON,kg,4000,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,44,KOL/KUBIS,SAYUR MAYUR,kg,8300,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,45,KENTANG,SAYUR MAYUR,kg,13100,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,46,Tomat Merah,SAYUR MAYUR,kg,7800,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,47,WORTEL,SAYUR MAYUR,kg,10400,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,48,BUNCIS,SAYUR MAYUR,kg,15300,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,54,Semen Gresik,SEMEN,40 kg,60750,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,55,Semen Tiga Roda,SEMEN,40 kg,47000,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,89,Semen Padang,SEMEN,40 kg,47000,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,90,Semen Tonasa,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,91,Semen Bosowa,SEMEN,40 kg,45500,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,93,Semen Dynamix,SEMEN,40 kg,46000,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,58,Ikan Bandeng,IKAN SEGAR,kg,35000,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,59,Ikan Kembung,IKAN SEGAR,kg,30000,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,61,Ikan Tuna,IKAN SEGAR,kg,,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,60,Ikan Tongkol,IKAN SEGAR,kg,34000,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,62,Ikan Cakalang,IKAN SEGAR,kg,,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,67,KAYU BALOK MERANTI (4 X 10),KAYU BALOK MERANTI (4 X 10),btg,180000,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,68,Papan Meranti (4m X 3cm X 20mm),PAPAN MERANTI (4M X 3CM X 20MM),lembar,30000,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,69,TRIPLEK (6MM),TRIPLEK (6MM),lembar,82500,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,71,Besi Beton 6 mm (12/9m),BESI BETON (SNI MURNI),btg,35000,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,72,Besi Beton 8 mm (12/9m),BESI BETON (SNI MURNI),btg,58000,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,73,Besi Beton 10 mm (12/9m),BESI BETON (SNI MURNI),btg,90000,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,74,Besi Beton 12 mm (12/9m),BESI BETON (SNI MURNI),btg,135000,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,81,Paku Ukuran 10Cm,PAKU,kg,19000,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,76,Paku Ukuran 2 Cm,PAKU,kg,21250,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,77,Paku Ukuran 3Cm,PAKU,kg,20000,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,78,Paku Ukuran 4Cm,PAKU,kg,20000,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,79,Paku Ukuran 5Cm,PAKU,kg,19000,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,80,Paku Ukuran 7Cm,PAKU,kg,19000,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,82,GAS ELPIGI 3 Kg,GAS ELPIGI 3 KG,kg,20000,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,84,Pupuk KCL Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,85,Pupuk NPK Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,86,Pupuk SP 35 Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,87,Pupuk Urea Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,pasuruankota,Kota Pasuruan,88,Pupuk ZA Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,2,Beras Premium,BERAS,kg,14900,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,4,Beras Medium,BERAS,kg,11700,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,7,Gula Kristal Putih,GULA,kg,18166,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,10,Minyak Goreng Curah,MINYAK GORENG,kg,20166,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,92,Minyak Goreng Kemasan Premium,MINYAK GORENG,1 liter,22166,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,95,Minyak Goreng Kemasan Sederhana,MINYAK GORENG,1 liter,,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,96,Minyak Goreng MINYAKITA,MINYAK GORENG,1 liter,15700,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,12,Daging Sapi Paha Belakang,DAGING,kg,140000,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,13,Daging Ayam Ras,DAGING,kg,39000,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,14,Daging Ayam Kampung,DAGING,ekor,73333,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,16,Telur Ayam Ras,TELUR AYAM,kg,27000,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,17,Telur Ayam Kampung,TELUR AYAM,kg,47666,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,20,Susu Kental Manis Merk Bendera,SUSU,370 gr/kl,12666,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,21,Susu Kental Manis Merk Indomilk,SUSU,370 gr/kl,12333,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,23,Susu Bubuk Merk Bendera (Instant),SUSU,400 gr/dos,41000,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,24,Susu Bubuk Merk Indomilk (Instant),SUSU,400 gr/dos,41000,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,25,Jagung Pipilan Kering,JAGUNG PIPILAN KERING,kg,5333,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,27,Bata,GARAM BERYODIUM,buah,516,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,28,Halus,GARAM BERYODIUM,kg,8000,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,30,Terigu Protein Sedang (Kemasan),TEPUNG TERIGU,kg,12000,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,32,Kedelai Impor,KACANG KEDELAI,kg,13333,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,33,Kedelai Lokal,KACANG KEDELAI,kg,,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,35,Indomie Rasa Kari Ayam,MIE INSTANT,bungkus,3166,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,37,Cabe Merah Keriting,CABE,kg,55000,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,38,Cabe Merah Besar,CABE,kg,39000,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,50,Cabe Rawit Merah,CABE,kg,73666,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,39,Bawang Merah,BAWANG,kg,31000,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,49,Bawang Putih Sinco/Honan,BAWANG,kg,26333,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,40,Ikan Asin Teri,IKAN ASIN TERI,kg,90000,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,41,KACANG HIJAU,KACANG HIJAU,kg,30000,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,42,KACANG TANAH,KACANG TANAH,kg,38000,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,43,KETELA POHON,KETELA POHON,kg,5166,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,44,KOL/KUBIS,SAYUR MAYUR,kg,11666,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,45,KENTANG,SAYUR MAYUR,kg,14666,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,46,Tomat Merah,SAYUR MAYUR,kg,12333,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,47,WORTEL,SAYUR MAYUR,kg,17333,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,48,BUNCIS,SAYUR MAYUR,kg,26666,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,54,Semen Gresik,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,55,Semen Tiga Roda,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,89,Semen Padang,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,90,Semen Tonasa,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,91,Semen Bosowa,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,93,Semen Dynamix,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,58,Ikan Bandeng,IKAN SEGAR,kg,35000,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,59,Ikan Kembung,IKAN SEGAR,kg,41666,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,61,Ikan Tuna,IKAN SEGAR,kg,31666,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,60,Ikan Tongkol,IKAN SEGAR,kg,30000,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,62,Ikan Cakalang,IKAN SEGAR,kg,32333,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,67,KAYU BALOK MERANTI (4 X 10),KAYU BALOK MERANTI (4 X 10),btg,,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,68,Papan Meranti (4m X 3cm X 20mm),PAPAN MERANTI (4M X 3CM X 20MM),lembar,,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,69,TRIPLEK (6MM),TRIPLEK (6MM),lembar,,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,71,Besi Beton 6 mm (12/9m),BESI BETON (SNI MURNI),btg,,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,72,Besi Beton 8 mm (12/9m),BESI BETON (SNI MURNI),btg,,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,73,Besi Beton 10 mm (12/9m),BESI BETON (SNI MURNI),btg,,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,74,Besi Beton 12 mm (12/9m),BESI BETON (SNI MURNI),btg,,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,81,Paku Ukuran 10Cm,PAKU,kg,,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,76,Paku Ukuran 2 Cm,PAKU,kg,,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,77,Paku Ukuran 3Cm,PAKU,kg,,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,78,Paku Ukuran 4Cm,PAKU,kg,,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,79,Paku Ukuran 5Cm,PAKU,kg,,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,80,Paku Ukuran 7Cm,PAKU,kg,,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,82,GAS ELPIGI 3 Kg,GAS ELPIGI 3 KG,kg,20000,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,84,Pupuk KCL Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,85,Pupuk NPK Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,86,Pupuk SP 35 Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,87,Pupuk Urea Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,probolinggokota,Kota Probolinggo,88,Pupuk ZA Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,2,Beras Premium,BERAS,kg,16333,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,4,Beras Medium,BERAS,kg,12645,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,7,Gula Kristal Putih,GULA,kg,18000,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,10,Minyak Goreng Curah,MINYAK GORENG,kg,21000,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,92,Minyak Goreng Kemasan Premium,MINYAK GORENG,1 liter,21500,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,95,Minyak Goreng Kemasan Sederhana,MINYAK GORENG,1 liter,,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,96,Minyak Goreng MINYAKITA,MINYAK GORENG,1 liter,15700,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,12,Daging Sapi Paha Belakang,DAGING,kg,128611,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,13,Daging Ayam Ras,DAGING,kg,38166,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,14,Daging Ayam Kampung,DAGING,ekor,67500,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,16,Telur Ayam Ras,TELUR AYAM,kg,26666,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,17,Telur Ayam Kampung,TELUR AYAM,kg,46666,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,20,Susu Kental Manis Merk Bendera,SUSU,370 gr/kl,12750,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,21,Susu Kental Manis Merk Indomilk,SUSU,370 gr/kl,12750,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,23,Susu Bubuk Merk Bendera (Instant),SUSU,400 gr/dos,,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,24,Susu Bubuk Merk Indomilk (Instant),SUSU,400 gr/dos,,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,25,Jagung Pipilan Kering,JAGUNG PIPILAN KERING,kg,10800,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,27,Bata,GARAM BERYODIUM,buah,1562,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,28,Halus,GARAM BERYODIUM,kg,9333,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,30,Terigu Protein Sedang (Kemasan),TEPUNG TERIGU,kg,12416,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,32,Kedelai Impor,KACANG KEDELAI,kg,15333,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,33,Kedelai Lokal,KACANG KEDELAI,kg,15000,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,35,Indomie Rasa Kari Ayam,MIE INSTANT,bungkus,3216,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,37,Cabe Merah Keriting,CABE,kg,56666,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,38,Cabe Merah Besar,CABE,kg,36833,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,50,Cabe Rawit Merah,CABE,kg,64666,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,39,Bawang Merah,BAWANG,kg,30500,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,49,Bawang Putih Sinco/Honan,BAWANG,kg,31666,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,40,Ikan Asin Teri,IKAN ASIN TERI,kg,86000,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,41,KACANG HIJAU,KACANG HIJAU,kg,29333,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,42,KACANG TANAH,KACANG TANAH,kg,38750,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,43,KETELA POHON,KETELA POHON,kg,7500,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,44,KOL/KUBIS,SAYUR MAYUR,kg,14666,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,45,KENTANG,SAYUR MAYUR,kg,17000,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,46,Tomat Merah,SAYUR MAYUR,kg,14000,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,47,WORTEL,SAYUR MAYUR,kg,16500,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,48,BUNCIS,SAYUR MAYUR,kg,20833,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,54,Semen Gresik,SEMEN,40 kg,62000,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,55,Semen Tiga Roda,SEMEN,40 kg,60000,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,89,Semen Padang,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,90,Semen Tonasa,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,91,Semen Bosowa,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,93,Semen Dynamix,SEMEN,40 kg,,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,58,Ikan Bandeng,IKAN SEGAR,kg,44500,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,59,Ikan Kembung,IKAN SEGAR,kg,60000,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,61,Ikan Tuna,IKAN SEGAR,kg,50000,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,60,Ikan Tongkol,IKAN SEGAR,kg,45166,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,62,Ikan Cakalang,IKAN SEGAR,kg,47500,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,67,KAYU BALOK MERANTI (4 X 10),KAYU BALOK MERANTI (4 X 10),btg,50000,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,68,Papan Meranti (4m X 3cm X 20mm),PAPAN MERANTI (4M X 3CM X 20MM),lembar,90000,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,69,TRIPLEK (6MM),TRIPLEK (6MM),lembar,80000,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,71,Besi Beton 6 mm (12/9m),BESI BETON (SNI MURNI),btg,36000,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,72,Besi Beton 8 mm (12/9m),BESI BETON (SNI MURNI),btg,53500,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,73,Besi Beton 10 mm (12/9m),BESI BETON (SNI MURNI),btg,82000,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,74,Besi Beton 12 mm (12/9m),BESI BETON (SNI MURNI),btg,114000,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,81,Paku Ukuran 10Cm,PAKU,kg,20000,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,76,Paku Ukuran 2 Cm,PAKU,kg,20500,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,77,Paku Ukuran 3Cm,PAKU,kg,20500,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,78,Paku Ukuran 4Cm,PAKU,kg,20000,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,79,Paku Ukuran 5Cm,PAKU,kg,20000,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,80,Paku Ukuran 7Cm,PAKU,kg,20000,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,82,GAS ELPIGI 3 Kg,GAS ELPIGI 3 KG,kg,20000,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,84,Pupuk KCL Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,85,Pupuk NPK Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,86,Pupuk SP 35 Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,87,Pupuk Urea Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
+2026-12-11,surabayakota,Kota Surabaya,88,Pupuk ZA Non Subsidi,PUPUK,kg,,2026-12-11 13:10:19
